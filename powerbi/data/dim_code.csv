@@ -1,0 +1,7 @@
+code,code_label,has_a_or_d
+0,None of these,0
+A,Bill above quote or no approval,1
+A+D,Above quote + Not needed,1
+B,Pricing unclear,0
+B+D,Unclear + Not needed,1
+D,Work not needed,1

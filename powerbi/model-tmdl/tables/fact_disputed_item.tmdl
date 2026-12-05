@@ -1,0 +1,25 @@
+table fact_disputed_item
+	lineageTag: 1a2cacd8-be5d-4d3f-a8fa-f966d3f90880
+
+	column review_key
+		dataType: int64
+		isHidden
+		lineageTag: 737a0f40-50f2-445a-9144-6fd833a0a099
+		sourceColumn: review_key
+
+	column item_code
+		dataType: string
+		isHidden
+		lineageTag: 3469aedc-98ef-40c4-85f1-81505c1ea58b
+		sourceColumn: item_code
+
+	partition fact_disputed_item = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_disputed_item.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"review_key", Int64.Type}, {"item_code", type text}})
+				in
+				    Typed
+

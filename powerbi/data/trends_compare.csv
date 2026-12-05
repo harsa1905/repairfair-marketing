@@ -1,0 +1,9 @@
+comparison,term,share,sort
+drivers,mechanic,0.98183,1
+drivers,fair trading complaint,0.01788,2
+drivers,mechanic scam,0.00019,3
+drivers,car repair complaint,0.0001,4
+owners,mechanic,0.99757,1
+owners,workshop software (any),0.00117,2
+owners,Workshop Software (the product),0.00107,3
+owners,MechanicDesk,0.00019,4

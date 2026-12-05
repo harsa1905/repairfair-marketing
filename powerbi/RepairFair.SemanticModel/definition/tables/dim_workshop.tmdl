@@ -1,0 +1,82 @@
+table dim_workshop
+	lineageTag: 68d76517-2102-4c5f-8668-9e63eeeeca34
+
+	column workshop_key
+		dataType: string
+		lineageTag: b3f25491-ae07-49ba-a4dc-6af5b308d25a
+		sourceColumn: workshop_key
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: b8a68174-6dfd-42b9-87ee-c03d61457b3a
+		sourceColumn: region
+
+	column sample_half
+		dataType: string
+		lineageTag: 1dae41c0-1646-4249-8a8d-346574eb8f19
+		sourceColumn: sample_half
+
+	column is_chain
+		dataType: int64
+		isHidden
+		lineageTag: 7b8268fa-7664-4973-aff2-81fec9748ad3
+		summarizeBy: none
+		sourceColumn: is_chain
+
+	column rating_band
+		dataType: string
+		lineageTag: 2e35781e-a968-4915-b830-baaf28ccc347
+		sourceColumn: rating_band
+		sortByColumn: rating_band_order
+
+	column rating_band_order
+		dataType: int64
+		isHidden
+		lineageTag: 152e26e5-4ec1-4282-a49b-9ea8e4b2a7e1
+		sourceColumn: rating_band_order
+
+	column size_band
+		dataType: string
+		lineageTag: 9dc49356-cf35-4998-a53a-3f925eec6c68
+		sourceColumn: size_band
+		sortByColumn: size_band_order
+
+	column size_band_order
+		dataType: int64
+		isHidden
+		lineageTag: 2de6af73-86c4-44c7-bb79-0837e2bdd120
+		sourceColumn: size_band_order
+
+	column coded_reviews
+		dataType: int64
+		lineageTag: 84ee063c-74d5-407b-8397-25729a39afa4
+		summarizeBy: none
+		sourceColumn: coded_reviews
+
+	column a_or_d_reviews
+		dataType: int64
+		lineageTag: 85ee373b-fc34-48f4-bc4b-bd33fbdf5f2d
+		summarizeBy: none
+		sourceColumn: a_or_d_reviews
+
+	column has_a_or_d
+		dataType: int64
+		lineageTag: e20ebe01-8e64-42d7-aefd-230b3888322e
+		summarizeBy: none
+		sourceColumn: has_a_or_d
+
+	column Chain = IF ( dim_workshop[is_chain] = 1, "Chain", "Independent" )
+		dataType: string
+		lineageTag: 9ba6744c-f01a-4311-ae5b-6fd4f91c8ab7
+
+	partition dim_workshop = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_workshop.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"workshop_key", type text}, {"region", type text}, {"sample_half", type text}, {"is_chain", Int64.Type}, {"rating_band", type text}, {"rating_band_order", Int64.Type}, {"size_band", type text}, {"size_band_order", Int64.Type}, {"coded_reviews", Int64.Type}, {"a_or_d_reviews", Int64.Type}, {"has_a_or_d", Int64.Type}})
+				in
+				    Typed
+

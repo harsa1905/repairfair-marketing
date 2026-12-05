@@ -1,0 +1,58 @@
+table dim_region
+	lineageTag: e8aeca47-632f-44a5-a755-2285744bf434
+
+	column region
+		dataType: string
+		lineageTag: f44b0334-001a-460d-aa62-27c097712904
+		sourceColumn: region
+
+	column workshops_found
+		dataType: int64
+		lineageTag: 3167f9c3-8d48-4c87-a71d-fd4ace9ead2b
+		sourceColumn: workshops_found
+
+	column independents
+		dataType: int64
+		lineageTag: f483ea65-8e15-4326-a2ed-cc2aeedea681
+		sourceColumn: independents
+
+	column light_vehicles
+		dataType: int64
+		lineageTag: fef4eb06-0689-4847-8182-d7332c9d22f3
+		sourceColumn: light_vehicles
+
+	column vehicles_per_listed_workshop
+		dataType: int64
+		lineageTag: 29b33f6f-2c6a-4eb6-90f5-1b22be383dff
+		sourceColumn: vehicles_per_listed_workshop
+
+	column median_others_within_2km
+		dataType: double
+		lineageTag: 41e64b5b-4e79-4e64-ac84-febbd1784ef2
+		sourceColumn: median_others_within_2km
+
+	column sampled_workshops
+		dataType: int64
+		lineageTag: 9a0fe7d0-100d-4f26-8dcf-b0eb80c0255d
+		sourceColumn: sampled_workshops
+
+	column a_or_d_low
+		dataType: double
+		lineageTag: a5a68c0b-b4ca-4b43-96ee-8c60892f8e9a
+		sourceColumn: a_or_d_low
+
+	column a_or_d_high
+		dataType: double
+		lineageTag: c8e455f2-099e-485f-81d4-e8457267cc36
+		sourceColumn: a_or_d_high
+
+	partition dim_region = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_region.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"region", type text}, {"workshops_found", Int64.Type}, {"independents", Int64.Type}, {"light_vehicles", Int64.Type}, {"vehicles_per_listed_workshop", Int64.Type}, {"median_others_within_2km", type number}, {"sampled_workshops", Int64.Type}, {"a_or_d_low", type number}, {"a_or_d_high", type number}})
+				in
+				    Typed
+

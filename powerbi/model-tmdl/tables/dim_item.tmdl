@@ -1,0 +1,28 @@
+table dim_item
+	lineageTag: b75d7ca2-64b6-4a3d-a492-aba7ff6d8c35
+
+	column item_code
+		dataType: string
+		lineageTag: 68ac7676-4702-4d40-9009-d2a255ff2bcb
+		sourceColumn: item_code
+
+	column item
+		dataType: string
+		lineageTag: 598b6156-15c8-41ab-8d52-3bc46c390ef1
+		sourceColumn: item
+
+	column photo_provable
+		dataType: int64
+		lineageTag: 602363b2-9580-4940-bc7b-76a2ef6c5dc3
+		sourceColumn: photo_provable
+
+	partition dim_item = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_item.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"item_code", type text}, {"item", type text}, {"photo_provable", Int64.Type}})
+				in
+				    Typed
+

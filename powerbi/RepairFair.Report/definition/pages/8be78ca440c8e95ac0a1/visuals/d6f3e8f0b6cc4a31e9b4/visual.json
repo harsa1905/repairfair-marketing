@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "d6f3e8f0b6cc4a31e9b4",
+  "position": {
+    "x": 30,
+    "y": 900,
+    "z": 6,
+    "height": 120,
+    "width": 1860,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "What it means for the plan",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Timing of visits can follow our readiness. Mobile mechanics stay worth testing as a segment (this shows driver demand, not that they would buy). Reach owners in person and through partners, not search ads. 'Logbook service' had too few searches to read, and Protractor is left out because its searches are mostly the geometry tool. Built by model/analyse_trends.py.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#605E5C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

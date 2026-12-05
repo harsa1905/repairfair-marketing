@@ -1,0 +1,208 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "08c1f45a39bc7f0862bf",
+  "position": {
+    "x": 30,
+    "y": 700,
+    "z": 6,
+    "height": 270,
+    "width": 1860,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_region"
+                    }
+                  },
+                  "Property": "region"
+                }
+              },
+              "queryRef": "dim_region.region",
+              "nativeQueryRef": "region",
+              "active": true,
+              "displayName": "Region"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_region"
+                    }
+                  },
+                  "Property": "workshops_found"
+                }
+              },
+              "queryRef": "dim_region.workshops_found",
+              "nativeQueryRef": "workshops_found",
+              "active": true,
+              "displayName": "Workshops listed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_region"
+                    }
+                  },
+                  "Property": "independents"
+                }
+              },
+              "queryRef": "dim_region.independents",
+              "nativeQueryRef": "independents",
+              "active": true,
+              "displayName": "Independents"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_region"
+                    }
+                  },
+                  "Property": "vehicles_per_listed_workshop"
+                }
+              },
+              "queryRef": "dim_region.vehicles_per_listed_workshop",
+              "nativeQueryRef": "vehicles_per_listed_workshop",
+              "active": true,
+              "displayName": "Registered light vehicles per workshop"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_region"
+                    }
+                  },
+                  "Property": "median_others_within_2km"
+                }
+              },
+              "queryRef": "dim_region.median_others_within_2km",
+              "nativeQueryRef": "median_others_within_2km",
+              "active": true,
+              "displayName": "Median other workshops within 2 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "A or D share"
+                }
+              },
+              "queryRef": "_Measures.A or D share",
+              "nativeQueryRef": "A or D share",
+              "active": false,
+              "displayName": "Share of reviews"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Region range low"
+                }
+              },
+              "queryRef": "_Measures.Region range low",
+              "nativeQueryRef": "Region range low",
+              "active": false,
+              "displayName": "95% range, low"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Region range high"
+                }
+              },
+              "queryRef": "_Measures.Region range high",
+              "nativeQueryRef": "Region range high",
+              "active": false,
+              "displayName": "95% range, high"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The market by region'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Listings found on Google Maps, Oct 2026. Vehicles from Transport for NSW registrations.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

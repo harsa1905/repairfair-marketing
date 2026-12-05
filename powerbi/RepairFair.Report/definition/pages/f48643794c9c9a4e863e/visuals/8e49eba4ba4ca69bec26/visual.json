@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "8e49eba4ba4ca69bec26",
+  "position": {
+    "x": 30,
+    "y": 890,
+    "z": 5,
+    "height": 120,
+    "width": 1860,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How to read it",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Default weights: complaint share 0.35, crowding 0.20, independents 0.20, walkability 0.25. Region centres are about 10 km apart for the East and Inner West, and about 17 km for the West and Inner West, so the East and Inner West make the best nearby pair in 52% of weightings. Built by model/region_score.py.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#605E5C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,7 @@
+region,a_or_d_low,vehicles_per_listed_workshop,independents,median_others_within_2km,pain_scaled,crowding_scaled,targets_scaled,walkable_scaled,score,rank,top1_share,top2_share
+Inner West,0.137,2158,93,26.0,0.342,1.0,0.522,1.0,0.674,1,0.563,0.892
+East,0.258,2953,45,19.0,1.0,0.611,0.0,0.462,0.588,2,0.21,0.503
+South,0.114,3667,98,24.0,0.217,0.262,0.576,0.846,0.455,3,0.0,0.014
+West,0.074,4158,137,26.0,0.0,0.022,1.0,1.0,0.454,4,0.217,0.469
+South-West,0.119,4202,123,19.0,0.245,0.0,0.848,0.462,0.371,5,0.01,0.108
+North,0.088,3230,86,13.0,0.076,0.476,0.446,0.0,0.211,6,0.0,0.014

@@ -1,0 +1,49 @@
+/// Three ways to send messages to drivers and what a busy Pro workshop costs to serve under each. From research/gtm/unit_economics.xlsx via model/export_unit_economics.py. Planning aid, not a forecast.
+table messaging_setups
+	lineageTag: 4bbff28b-0b70-4b3f-9026-9bc006b92515
+
+	column setup
+		dataType: string
+		lineageTag: 6d19ea97-82c9-4206-aff0-148931f053c9
+		summarizeBy: none
+		sourceColumn: setup
+		sortByColumn: sort
+
+	column messaging_per_quote
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 398a9139-ce45-4752-9fda-81e16264b171
+		summarizeBy: sum
+		sourceColumn: messaging_per_quote
+
+	column monthly_cost_to_serve
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: edfa9685-be62-456c-8162-313f651bcc7f
+		summarizeBy: sum
+		sourceColumn: monthly_cost_to_serve
+
+	column margin_at_49
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 5ed49721-9269-49af-8727-dea8d40f9ae4
+		summarizeBy: sum
+		sourceColumn: margin_at_49
+
+	column sort
+		dataType: int64
+		isHidden
+		lineageTag: c4011434-d019-46a8-b6ed-9d2714ecda1a
+		summarizeBy: none
+		sourceColumn: sort
+
+	partition messaging_setups = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "messaging_setups.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"setup", type text}, {"messaging_per_quote", type number}, {"monthly_cost_to_serve", type number}, {"margin_at_49", type number}, {"sort", Int64.Type}})
+				in
+				    Typed
+

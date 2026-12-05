@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RepairFair: workshop sales sheet (one-page A4)</title>
+<meta name="description" content="One-page A4 sales sheet for independent Sydney car repair workshops: itemised quotes approved by text, nothing to switch, free to start.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/showcase.css">
+<style>
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  .sheet-bar {
+    max-width: 794px;
+    width: calc(100% - 2 * var(--gutter));
+    margin: 0 auto 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 15px;
+    color: var(--ink-2);
+  }
+
+  .sheet-form {
+    max-width: 794px;
+    padding: 22px 26px;
+  }
+
+  .sheet-form .form-section + .form-section {
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+
+  .sheet-form h1 {
+    font-size: clamp(28px, 3.6vw, 36px);
+    margin: 14px 0 6px;
+    max-width: 28ch;
+  }
+
+  .sheet-form h2 {
+    font-size: 20px;
+    margin: 0 0 6px;
+  }
+
+  .sheet-form .lede {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .sheet-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sheet-brand img {
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
+    background: #ffffff;
+    padding: 2px;
+    display: block;
+  }
+
+  .sheet-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 2px solid var(--navy);
+    background: var(--cell);
+  }
+
+  .sheet-steps li {
+    display: grid;
+    grid-template-columns: 10.5rem 1fr;
+    gap: 6px 14px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--rule-2);
+    align-items: baseline;
+  }
+
+  .sheet-steps li:last-child {
+    border-bottom: 0;
+  }
+
+  .sheet-steps .sk {
+    font: 700 16px/1.2 var(--font-cond);
+    color: var(--navy);
+  }
+
+  .sheet-steps p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.4;
+  }
+
+  .sheet-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px 18px;
+    flex-wrap: wrap;
+    border: 2px solid var(--navy);
+    background: var(--head-fill);
+    padding: 10px 14px;
+    margin-top: 14px;
+  }
+
+  .sheet-cta-title {
+    display: block;
+    font: 700 18px/1.2 var(--font-cond);
+    color: var(--navy);
+  }
+
+  .sheet-cta-url {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-top: 2px;
+    word-break: break-all;
+  }
+
+  .sheet-foot {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.35;
+    color: var(--ink-2);
+    display: flex;
+    justify-content: space-between;
+    gap: 8px 16px;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 640px) {
+    .sheet-bar {
+      margin-left: 0;
+      margin-right: 0;
+      padding: 0 16px;
+    }
+
+    .sheet-steps li {
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .site-nav,
+    .sheet-bar,
+    .site-footer {
+      display: none;
+    }
+
+    .sheet-form {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      box-shadow: none;
+      border-radius: 0;
+    }
+
+    .sheet-form .form-section + .form-section {
+      margin-top: 11px;
+      padding-top: 10px;
+    }
+
+    .sheet-form h1 {
+      font-size: 27px;
+      margin: 10px 0 4px;
+    }
+
+    .sheet-form h2 {
+      font-size: 18px;
+      margin: 0 0 4px;
+    }
+
+    .sheet-form .lede {
+      font-size: 14px;
+      line-height: 1.38;
+    }
+
+    .form-hdr-title {
+      font-size: 18px;
+      padding: 7px 10px;
+    }
+
+    .form-hdr-field {
+      padding: 5px 10px 6px;
+    }
+
+    .form-hdr-field .k {
+      font-size: 12px;
+    }
+
+    .form-hdr-field .v {
+      font-size: 13.5px;
+    }
+
+    .ruled-grid > li,
+    .ruled-grid > div {
+      padding: 8px 10px;
+    }
+
+    .ruled-grid .rk {
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+
+    .ruled-grid p {
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .ruled-grid small {
+      font-size: 12px;
+    }
+
+    .sheet-steps li {
+      padding: 6px 10px;
+      grid-template-columns: 9.2rem 1fr;
+    }
+
+    .sheet-steps .sk {
+      font-size: 14.5px;
+    }
+
+    .sheet-steps p {
+      font-size: 13px;
+      line-height: 1.34;
+    }
+
+    .sheet-cta {
+      padding: 8px 12px;
+      margin-top: 10px;
+    }
+
+    .sheet-cta-title {
+      font-size: 16px;
+    }
+
+    .sheet-cta-url {
+      font-size: 13.5px;
+    }
+
+    .sheet-cta a {
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .sheet-foot {
+      margin-top: 8px;
+      font-size: 11.5px;
+    }
+
+    .form-section,
+    .sheet-steps,
+    .ruled-grid,
+    .sheet-cta {
+      break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <a class="brand" href="index.html"><img src="assets/img/repairfair-mark.png" alt="">RepairFair</a>
+  <nav aria-label="Pages">
+    <a href="index.html">Case study</a>
+    <a href="product.html">Product</a>
+    <a href="research.html">Research</a>
+    <a href="go-to-market.html">Go-to-market</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<div class="sheet-bar">
+  <span>One-page A4 sheet for workshop drop-in visits.</span>
+  <button type="button" class="btn btn-primary" onclick="window.print()">Print this page</button>
+</div>
+
+<main class="form sheet-form">
+  <section class="form-section">
+    <div class="form-hdr form-hdr--3" role="group" aria-label="Sales sheet details">
+      <div class="form-hdr-title"><span class="sheet-brand"><img src="assets/img/repairfair-mark.png" alt="">RepairFair</span></div>
+      <div class="form-hdr-field"><span class="k">Built for</span><span class="v">Independent workshops (1 to 5 mechanics)</span></div>
+      <div class="form-hdr-field"><span class="k">Status</span><span class="v">Working prototype, not yet available</span></div>
+    </div>
+
+    <h1>Written approval for every job and extra, before you touch the car</h1>
+    <p class="lede">RepairFair lets workshops send itemised quotes that drivers approve by text, so nothing reaches the bill without their OK.</p>
+  </section>
+
+  <section class="form-section" aria-labelledby="problem-heading">
+    <h2 id="problem-heading">Why owners lose time at the counter</h2>
+    <div class="ruled-grid ruled-grid--2">
+      <div>
+        <span class="rk">Phone calls leave no record</span>
+        <p>When extra work turns up on the hoist, a quick phone call is easy to forget by pick-up. When a driver says "I never approved that", you end up arguing at the counter or wearing the cost.</p>
+      </div>
+      <div>
+        <span class="rk">Good workshops get these reviews too</span>
+        <p>In a study of Sydney workshop Google reviews, about 1 in 5 negative reviews were about bills above the quote, work done without approval, or work the driver felt wasn't needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" aria-labelledby="how-heading">
+    <h2 id="how-heading">How it works</h2>
+    <ol class="sheet-steps">
+      <li>
+        <span class="sk">Draft the quote</span>
+        <p>Type rough notes or record a short voice note, or enter lines yourself. Parts and labour are itemised, with each line marked Needed now, Can wait or Optional, and a photo or measurement attached to anything needed now.</p>
+      </li>
+      <li>
+        <span class="sk">Driver approves by text</span>
+        <p>The driver opens a link on their phone with no app to download, sees a plain-English reason for each line (with Chinese or Vietnamese available while English stays the record), and taps to approve item by item.</p>
+      </li>
+      <li>
+        <span class="sk">Extras go the same way</span>
+        <p>Extra work found mid-job goes through the same text approval. Every OK is timestamped in a searchable job history, so both sides keep the same record.</p>
+      </li>
+      <li>
+        <span class="sk">Invoice without retyping</span>
+        <p>Build the invoice straight from the approved lines, and turn "Can wait" items into follow-up reminders.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="form-section" aria-labelledby="fit-pricing-heading">
+    <h2 id="fit-pricing-heading">Nothing to switch, and free to start</h2>
+    <div class="ruled-grid">
+      <div>
+        <span class="rk">Nothing to switch</span>
+        <p>Sits alongside whatever you already use: paper, phone and messages, or your current workshop software. No system to replace and no driver app.</p>
+      </div>
+      <div>
+        <span class="rk">Free to start</span>
+        <p>Free up to about 20 quotes a month. Try it on a few jobs a week.</p>
+        <small>Drivers never pay</small>
+      </div>
+      <div>
+        <span class="rk">Pro: $49 a month (planned)</span>
+        <p>Unlimited quotes, AI drafting, photos and Xero sync. One price for the whole workshop, not per user.</p>
+        <small>Planned price, ex GST</small>
+      </div>
+    </div>
+
+    <div class="sheet-cta">
+      <div>
+        <span class="sheet-cta-title">See the prototype on GitHub</span>
+        <span class="sheet-cta-url"><a href="https://github.com/harsa1905/repairfair">https://github.com/harsa1905/repairfair</a></span>
+      </div>
+      <span class="stamp">Prototype</span>
+    </div>
+
+    <div class="sheet-foot">
+      <span>RepairFair is a working prototype, not yet available.</span>
+      <span>Review figure: AI-coded; spot-checked by a person on 60 reviews.</span>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>RepairFair is a working prototype, not yet available.</span>
+  <span class="site-footer-links">
+    <a href="https://github.com/harsa1905/repairfair">See the prototype on GitHub</a>
+    <a href="https://www.linkedin.com/in/harsameep-khurana">LinkedIn</a>
+  </span>
+</footer>
+
+<script src="assets/js/showcase.js" defer></script>
+</body>
+</html>

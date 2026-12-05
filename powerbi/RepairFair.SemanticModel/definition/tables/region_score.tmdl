@@ -1,0 +1,105 @@
+/// Where to start: six Sydney regions scored on complaint share (low end of range), crowding, independents and walkability. Built by model/region_score.py. Planning aid, not a forecast.
+table region_score
+	lineageTag: 0c1c7ac5-43cc-4207-aa4b-b43467ea7625
+
+	column region
+		dataType: string
+		lineageTag: e89a0078-a73e-407e-8b6b-9409e00e7944
+		sourceColumn: region
+
+	/// Low end of the 95% range for the A or D share
+	column a_or_d_low
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a6ebda5a-e24e-4410-beb1-8dc40e9e19ab
+		summarizeBy: none
+		sourceColumn: a_or_d_low
+
+	column vehicles_per_listed_workshop
+		dataType: int64
+		formatString: #,0
+		lineageTag: ebf92ef9-1dd3-4bf4-8752-f4cfca14a554
+		summarizeBy: none
+		sourceColumn: vehicles_per_listed_workshop
+
+	column independents
+		dataType: int64
+		lineageTag: cb39bc6d-af6d-4dcd-8713-9f1e5503f477
+		summarizeBy: none
+		sourceColumn: independents
+
+	column median_others_within_2km
+		dataType: double
+		formatString: 0
+		lineageTag: 3d5537c9-7a93-49c6-8cd4-6a64ec06c155
+		summarizeBy: none
+		sourceColumn: median_others_within_2km
+
+	column pain_scaled
+		dataType: double
+		formatString: 0.00
+		lineageTag: ce4c4501-eb3e-4f01-98a7-a12307ca96ba
+		summarizeBy: none
+		sourceColumn: pain_scaled
+
+	column crowding_scaled
+		dataType: double
+		formatString: 0.00
+		lineageTag: 0b448a28-5245-49bb-bbab-93fa955a1bb5
+		summarizeBy: none
+		sourceColumn: crowding_scaled
+
+	column targets_scaled
+		dataType: double
+		formatString: 0.00
+		lineageTag: 73ebf983-e12b-43f9-a8a5-8648f837d542
+		summarizeBy: none
+		sourceColumn: targets_scaled
+
+	column walkable_scaled
+		dataType: double
+		formatString: 0.00
+		lineageTag: 0956ede8-eaa5-421e-979f-a2aa8431c799
+		summarizeBy: none
+		sourceColumn: walkable_scaled
+
+	/// Weighted score: pain 0.35, crowding 0.20, targets 0.20, walkable 0.25
+	column score
+		dataType: double
+		formatString: 0.00
+		lineageTag: 2f33e88f-0e20-4cfc-99a3-56ab99f6a43c
+		summarizeBy: sum
+		sourceColumn: score
+
+	column rank
+		dataType: int64
+		lineageTag: 922c74a5-0900-4e95-8235-f86fa4d60253
+		summarizeBy: none
+		sourceColumn: rank
+
+	/// Share of 286 weightings where the region ranks first
+	column top1_share
+		dataType: double
+		formatString: 0%
+		lineageTag: 22b49d0e-e344-4946-a0c0-56708d63775f
+		summarizeBy: sum
+		sourceColumn: top1_share
+
+	/// Share of 286 weightings where the region ranks in the top two
+	column top2_share
+		dataType: double
+		formatString: 0%
+		lineageTag: 08dee9b9-6e3d-4ecf-a021-dc2f7c7dff14
+		summarizeBy: sum
+		sourceColumn: top2_share
+
+	partition region_score = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "region_score.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"region", type text}, {"a_or_d_low", type number}, {"vehicles_per_listed_workshop", Int64.Type}, {"independents", Int64.Type}, {"median_others_within_2km", type number}, {"pain_scaled", type number}, {"crowding_scaled", type number}, {"targets_scaled", type number}, {"walkable_scaled", type number}, {"score", type number}, {"rank", Int64.Type}, {"top1_share", type number}, {"top2_share", type number}})
+				in
+				    Typed
+

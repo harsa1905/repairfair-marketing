@@ -1,0 +1,208 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c9ee11107698d6d24c0e",
+  "position": {
+    "x": 30,
+    "y": 570,
+    "z": 4,
+    "height": 300,
+    "width": 1860,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "region_score"
+                    }
+                  },
+                  "Property": "region"
+                }
+              },
+              "queryRef": "region_score.region",
+              "nativeQueryRef": "region",
+              "active": true,
+              "displayName": "Region"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "region_score"
+                    }
+                  },
+                  "Property": "a_or_d_low"
+                }
+              },
+              "queryRef": "region_score.a_or_d_low",
+              "nativeQueryRef": "a_or_d_low",
+              "active": true,
+              "displayName": "A or D share, low end of range"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "region_score"
+                    }
+                  },
+                  "Property": "vehicles_per_listed_workshop"
+                }
+              },
+              "queryRef": "region_score.vehicles_per_listed_workshop",
+              "nativeQueryRef": "vehicles_per_listed_workshop",
+              "active": true,
+              "displayName": "Vehicles per listed workshop"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "region_score"
+                    }
+                  },
+                  "Property": "independents"
+                }
+              },
+              "queryRef": "region_score.independents",
+              "nativeQueryRef": "independents",
+              "active": true,
+              "displayName": "Independents listed"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "region_score"
+                    }
+                  },
+                  "Property": "median_others_within_2km"
+                }
+              },
+              "queryRef": "region_score.median_others_within_2km",
+              "nativeQueryRef": "median_others_within_2km",
+              "active": true,
+              "displayName": "Median others within 2 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Region score"
+                }
+              },
+              "queryRef": "_Measures.Region score",
+              "nativeQueryRef": "Region score",
+              "active": false,
+              "displayName": "Score, default weights"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "region_score"
+                    }
+                  },
+                  "Property": "rank"
+                }
+              },
+              "queryRef": "region_score.rank",
+              "nativeQueryRef": "rank",
+              "active": true,
+              "displayName": "Rank"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Top two share"
+                }
+              },
+              "queryRef": "_Measures.Top two share",
+              "nativeQueryRef": "Top two share",
+              "active": false,
+              "displayName": "Top two share"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The inputs'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Complaint share uses the low end of each region''s 95% range, so a small, noisy region is not favoured.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

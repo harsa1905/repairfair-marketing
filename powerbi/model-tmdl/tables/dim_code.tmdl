@@ -1,0 +1,28 @@
+table dim_code
+	lineageTag: c565e9c0-4d60-4518-9af1-f8c4d7043353
+
+	column code
+		dataType: string
+		lineageTag: 491693de-3d07-4534-b068-15fae27fb8fb
+		sourceColumn: code
+
+	column code_label
+		dataType: string
+		lineageTag: 7e0774bc-1547-4c97-81d9-0045cc186081
+		sourceColumn: code_label
+
+	column has_a_or_d
+		dataType: int64
+		lineageTag: b6f5da47-4790-4b8e-8ecc-87ad1d2be3b8
+		sourceColumn: has_a_or_d
+
+	partition dim_code = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_code.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"code", type text}, {"code_label", type text}, {"has_a_or_d", Int64.Type}})
+				in
+				    Typed
+

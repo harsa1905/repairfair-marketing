@@ -1,0 +1,34 @@
+/// Google Trends, Australia: top searches related to 'mechanic' (100 = most searched). Collected by hand.
+table trends_related
+	lineageTag: bccecb90-b6c8-485f-8c0c-f2011c4441f5
+
+	column query
+		dataType: string
+		lineageTag: e2a601e5-b365-43be-a825-de665ba0d945
+		summarizeBy: none
+		sourceColumn: query
+		sortByColumn: rank
+
+	column score
+		dataType: int64
+		lineageTag: 20c01916-02b8-4dcb-bb6a-9d92e2266b04
+		summarizeBy: sum
+		sourceColumn: score
+
+	column rank
+		dataType: int64
+		lineageTag: 791b044e-c380-4cad-b137-fee78e596df5
+		summarizeBy: none
+		sourceColumn: rank
+		isHidden
+
+	partition trends_related = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "trends_related.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"query", type text}, {"score", Int64.Type}, {"rank", Int64.Type}})
+				in
+				    Typed
+

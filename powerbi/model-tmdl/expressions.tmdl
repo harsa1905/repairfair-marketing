@@ -1,0 +1,4 @@
+/// Folder holding the exported CSVs, ending in a backslash
+expression DataFolder = "C:\uni\portfolio\repairfair-marketing\powerbi\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: deda029f-bf58-46dc-b3a0-24c49dd0b0e2
+

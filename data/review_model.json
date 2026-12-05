@@ -1,0 +1,541 @@
+{
+ "label": "AI-coded; a person checked a random 60 of them",
+ "data": {
+  "workshops_sampled": 175,
+  "workshops_with_coded_reviews": 174,
+  "reviews_coded": 1754,
+  "what": "1 and 2 star Google reviews with text, up to 28 lowest-rated per workshop",
+  "regions": {
+   "East": {
+    "workshops": 25,
+    "reviews": 284
+   },
+   "Inner West": {
+    "workshops": 29,
+    "reviews": 328
+   },
+   "North": {
+    "workshops": 30,
+    "reviews": 308
+   },
+   "South": {
+    "workshops": 30,
+    "reviews": 278
+   },
+   "South-West": {
+    "workshops": 30,
+    "reviews": 293
+   },
+   "West": {
+    "workshops": 30,
+    "reviews": 263
+   }
+  },
+  "gaps": [
+   "One sampled workshop returned no reviews",
+   "East has 25 workshops, not 30: only 10 more were eligible",
+   "Dates for the new half are accurate to the year only"
+  ]
+ },
+ "complaint_mix": [
+  {
+   "topic": "Staff",
+   "reviews": 715,
+   "share": 0.408
+  },
+  {
+   "topic": "Workmanship",
+   "reviews": 605,
+   "share": 0.345
+  },
+  {
+   "topic": "Price too high",
+   "reviews": 490,
+   "share": 0.279
+  },
+  {
+   "topic": "Bill above quote, no approval or unnecessary work",
+   "reviews": 331,
+   "share": 0.189
+  },
+  {
+   "topic": "Time",
+   "reviews": 233,
+   "share": 0.133
+  },
+  {
+   "topic": "Pricing unclear",
+   "reviews": 51,
+   "share": 0.029
+  }
+ ],
+ "surprise_bill": {
+  "definition": "Review says the bill went above a quote, work was done without approval (A), or the work was not needed (D)",
+  "a_or_d": 0.189,
+  "range": [
+   0.162,
+   0.214
+  ],
+  "range_method": "Workshop bootstrap stratified by region, 10,000 draws",
+  "a": 0.064,
+  "d": 0.136,
+  "b_pricing_unclear": 0.029,
+  "checks": {
+   "without_flagged": 0.189,
+   "from_2022_on": 0.188,
+   "without_3_biggest_workshops": 0.182,
+   "average_of_workshops": 0.168,
+   "one_star_only": 0.192
+  },
+  "weighted_by_listed_independents": 0.172,
+  "halves": {
+   "original": {
+    "reviews": 963,
+    "workshops": 90,
+    "a_or_d": 0.183,
+    "range": [
+     0.146,
+     0.218
+    ],
+    "a": 0.053,
+    "d": 0.137
+   },
+   "new": {
+    "reviews": 791,
+    "workshops": 84,
+    "a_or_d": 0.196,
+    "range": [
+     0.163,
+     0.231
+    ],
+    "a": 0.078,
+    "d": 0.134
+   }
+  },
+  "both_coders_agree": 0.181,
+  "both_coders_agree_range": [
+   0.156,
+   0.205
+  ],
+  "amounts": {
+   "reviews_with_both": 30,
+   "bill_above_quote": 29,
+   "median_rise": 0.7
+  },
+  "job_type": {
+   "a_or_d_reviews_by_job": {
+    "inspection": {
+     "reviews": 121,
+     "share_of_known": 0.425
+    },
+    "repair": {
+     "reviews": 98,
+     "share_of_known": 0.344
+    },
+    "service": {
+     "reviews": 64,
+     "share_of_known": 0.225
+    },
+    "unclear": {
+     "reviews": 46,
+     "share_of_known": null
+    },
+    "other": {
+     "reviews": 2,
+     "share_of_known": 0.007
+    }
+   },
+   "new_half_rate_by_job": {
+    "inspection": {
+     "reviews": 102,
+     "a_or_d": 0.451
+    },
+    "service": {
+     "reviews": 129,
+     "a_or_d": 0.248
+    },
+    "repair": {
+     "reviews": 260,
+     "a_or_d": 0.196
+    },
+    "other": {
+     "reviews": 88,
+     "a_or_d": 0.011
+    },
+    "unclear": {
+     "reviews": 212,
+     "a_or_d": 0.118
+    }
+   },
+   "d_reviews_from_inspections": 0.454
+  }
+ },
+ "good_workshops_too": {
+  "workshops": 109,
+  "with_at_least_one_a_or_d": 65
+ },
+ "rating_impact": {
+  "workshops": 175,
+  "workshops_with_a_or_d": 113,
+  "median_gain_all_workshops": 0.033,
+  "median_gain_workshops_with_a_or_d": 0.056,
+  "gain_interquartile_range_workshops_with_a_or_d": [
+   0.035,
+   0.096
+  ],
+  "max_gain": 0.625,
+  "move_above_4_5": 10,
+  "below_4_5_now": 74,
+  "assumption": "Assumes each A or D review would not have been written if the extra work had been approved in writing first. Averages use the listing's star counts; only coded 1 and 2 star reviews with text are removed, so this is a lower bound for workshops with more than 28 low reviews."
+ },
+ "owner_replies": {
+  "reviews": 2106,
+  "with_owner_reply": 0.411,
+  "replies_disputing_customer": 70,
+  "disputing_share_of_replies": 0.081,
+  "by_half": {
+   "original": {
+    "reviews": 1133,
+    "with_owner_reply": 0.468,
+    "disputing": 36
+   },
+   "new": {
+    "reviews": 973,
+    "with_owner_reply": 0.345,
+    "disputing": 34
+   }
+  },
+  "note": "Includes 1 and 2 star reviews without text. Disputes in the new half come from a keyword rule on the reply; the original half used an earlier flag, so the halves are not measured identically."
+ },
+ "regions": {
+  "East": {
+   "a_or_d": 0.327,
+   "range": [
+    0.258,
+    0.383
+   ],
+   "reviews": 284,
+   "workshops": 25
+  },
+  "Inner West": {
+   "a_or_d": 0.192,
+   "range": [
+    0.137,
+    0.246
+   ],
+   "reviews": 328,
+   "workshops": 29
+  },
+  "North": {
+   "a_or_d": 0.143,
+   "range": [
+    0.088,
+    0.205
+   ],
+   "reviews": 308,
+   "workshops": 30
+  },
+  "South": {
+   "a_or_d": 0.158,
+   "range": [
+    0.114,
+    0.212
+   ],
+   "reviews": 278,
+   "workshops": 30
+  },
+  "South-West": {
+   "a_or_d": 0.184,
+   "range": [
+    0.119,
+    0.244
+   ],
+   "reviews": 293,
+   "workshops": 30
+  },
+  "West": {
+   "a_or_d": 0.125,
+   "range": [
+    0.074,
+    0.177
+   ],
+   "reviews": 263,
+   "workshops": 30
+  }
+ },
+ "market": {
+  "workshops_found": 607,
+  "independent_share": 0.959,
+  "regions": {
+   "Inner West": {
+    "workshops_found": 96,
+    "independents": 93,
+    "median_others_within_2km": 26.0,
+    "light_vehicles_registered": 207155,
+    "vehicles_per_listed_workshop": 2158
+   },
+   "East": {
+    "workshops_found": 46,
+    "independents": 45,
+    "median_others_within_2km": 19.0,
+    "light_vehicles_registered": 135848,
+    "vehicles_per_listed_workshop": 2953
+   },
+   "North": {
+    "workshops_found": 90,
+    "independents": 86,
+    "median_others_within_2km": 13.0,
+    "light_vehicles_registered": 290701,
+    "vehicles_per_listed_workshop": 3230
+   },
+   "South": {
+    "workshops_found": 105,
+    "independents": 98,
+    "median_others_within_2km": 24,
+    "light_vehicles_registered": 385017,
+    "vehicles_per_listed_workshop": 3667
+   },
+   "West": {
+    "workshops_found": 140,
+    "independents": 137,
+    "median_others_within_2km": 26.0,
+    "light_vehicles_registered": 582094,
+    "vehicles_per_listed_workshop": 4158
+   },
+   "South-West": {
+    "workshops_found": 130,
+    "independents": 123,
+    "median_others_within_2km": 19.0,
+    "light_vehicles_registered": 546282,
+    "vehicles_per_listed_workshop": 4202
+   }
+  },
+  "vehicles_snapshot_month": "2026-11",
+  "nsw_businesses_anzsic_9419": {
+   "financial_year": "2024-25",
+   "operating_end": 8243,
+   "entry_rate_pct": 13.3,
+   "exit_rate_pct": 11.5,
+   "note": "ABS Counts of Australian Businesses, ANZSIC 9419 (Other Automotive Repair and Maintenance). Businesses, not workshops."
+  },
+  "sources": [
+   "Google Maps listings found Oct 2026 (21 councils)",
+   "Transport for NSW registration data by LGA",
+   "ABS Counts of Australian Businesses (8165.0), ANZSIC 9419"
+  ]
+ },
+ "illustrative_revenue": {
+  "label": "illustrative, not a forecast",
+  "workshops_found": 607,
+  "price_per_month": 49,
+  "scenarios": [
+   {
+    "adoption": 0.02,
+    "workshops": 12,
+    "annual_revenue": 7056
+   },
+   {
+    "adoption": 0.05,
+    "workshops": 30,
+    "annual_revenue": 17640
+   },
+   {
+    "adoption": 0.1,
+    "workshops": 61,
+    "annual_revenue": 35868
+   }
+  ],
+  "note": "Workshops rounded to whole numbers before multiplying. Sydney listings found only; free tier not counted."
+ },
+ "coder_agreement": {
+  "original_60_review_check": {
+   "claude vs ai1": {
+    "a_or_d_agree": 0.933,
+    "a_or_d_kappa": 0.865,
+    "exact_agree": 0.867,
+    "exact_kappa": 0.796
+   },
+   "claude vs ai2": {
+    "a_or_d_agree": 0.9,
+    "a_or_d_kappa": 0.8,
+    "exact_agree": 0.817,
+    "exact_kappa": 0.723
+   },
+   "ai1 vs ai2": {
+    "a_or_d_agree": 0.967,
+    "a_or_d_kappa": 0.933,
+    "exact_agree": 0.95,
+    "exact_kappa": 0.926
+   }
+  },
+  "gemini_blind_all_reviews": {
+   "coder": "Gemini (via Antigravity), blind",
+   "reviews_compared": 1754,
+   "a_or_d_agreement": 0.97,
+   "a_or_d_kappa": 0.906,
+   "full_code_agreement": 0.954,
+   "full_code_kappa": 0.876,
+   "claude_a_or_d": 0.189,
+   "gemini_a_or_d": 0.204,
+   "both_a_or_d": 0.181,
+   "both_a_or_d_range": [
+    0.156,
+    0.205
+   ],
+   "by_half": {
+    "original": 0.964,
+    "new": 0.979
+   }
+  },
+  "human_check": {
+   "checker": "one person (the author), blind to the AI codes",
+   "reviews": 60,
+   "by_half": {
+    "original": 30,
+    "new": 30
+   },
+   "a_or_d_agreement": 0.917,
+   "a_or_d_kappa": 0.659,
+   "full_code_agreement": 0.917,
+   "full_code_kappa": 0.718,
+   "human_a_or_d": 0.167,
+   "claude_a_or_d_same_reviews": 0.117,
+   "job_type_agreement": 0.794,
+   "job_type_reviews": 34,
+   "gemini_a_or_d_agreement": 0.95,
+   "gemini_a_or_d_kappa": 0.795
+  }
+ },
+ "what_goes_with_a_or_d": {
+  "label": "exploratory",
+  "outcome": "review coded A or D",
+  "method": "Logistic regression with a random intercept per workshop (statsmodels BinomialBayesMixedGLM, variational Bayes), checked against GEE with exchangeable correlation clustered on workshop. Listing rating and log review count are centred. Region baseline: Inner West.",
+  "reviews": 1754,
+  "workshops": 174,
+  "workshop_sd_log_odds": 0.691,
+  "icc": 0.127,
+  "terms": {
+   "region: East": {
+    "odds_ratio_mixed": 1.941,
+    "range_mixed": [
+     1.502,
+     2.508
+    ],
+    "odds_ratio_gee": 1.906,
+    "range_gee": [
+     1.206,
+     3.013
+    ]
+   },
+   "region: North": {
+    "odds_ratio_mixed": 0.673,
+    "range_mixed": [
+     0.484,
+     0.936
+    ],
+    "odds_ratio_gee": 0.723,
+    "range_gee": [
+     0.407,
+     1.284
+    ]
+   },
+   "region: South": {
+    "odds_ratio_mixed": 0.85,
+    "range_mixed": [
+     0.611,
+     1.182
+    ],
+    "odds_ratio_gee": 0.849,
+    "range_gee": [
+     0.489,
+     1.472
+    ]
+   },
+   "region: South-West": {
+    "odds_ratio_mixed": 0.84,
+    "range_mixed": [
+     0.619,
+     1.14
+    ],
+    "odds_ratio_gee": 0.882,
+    "range_gee": [
+     0.511,
+     1.522
+    ]
+   },
+   "region: West": {
+    "odds_ratio_mixed": 0.543,
+    "range_mixed": [
+     0.374,
+     0.789
+    ],
+    "odds_ratio_gee": 0.576,
+    "range_gee": [
+     0.321,
+     1.034
+    ]
+   },
+   "listing_rating_c": {
+    "odds_ratio_mixed": 0.729,
+    "range_mixed": [
+     0.542,
+     0.981
+    ],
+    "odds_ratio_gee": 0.745,
+    "range_gee": [
+     0.467,
+     1.187
+    ]
+   },
+   "log_reviews_c": {
+    "odds_ratio_mixed": 1.242,
+    "range_mixed": [
+     1.092,
+     1.413
+    ],
+    "odds_ratio_gee": 1.218,
+    "range_gee": [
+     1.002,
+     1.48
+    ]
+   },
+   "two_star": {
+    "odds_ratio_mixed": 0.662,
+    "range_mixed": [
+     0.399,
+     1.098
+    ],
+    "odds_ratio_gee": 0.691,
+    "range_gee": [
+     0.421,
+     1.134
+    ]
+   },
+   "owner_replied": {
+    "odds_ratio_mixed": 0.877,
+    "range_mixed": [
+     0.724,
+     1.062
+    ],
+    "odds_ratio_gee": 0.906,
+    "range_gee": [
+     0.691,
+     1.187
+    ]
+   },
+   "new_half": {
+    "odds_ratio_mixed": 1.434,
+    "range_mixed": [
+     1.195,
+     1.722
+    ],
+    "odds_ratio_gee": 1.369,
+    "range_gee": [
+     0.985,
+     1.901
+    ]
+   }
+  },
+  "not_included": "Reviews per year: listing age is not available, so review count stands in for size."
+ }
+}

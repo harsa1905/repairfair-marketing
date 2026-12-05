@@ -1,0 +1,119 @@
+table fact_review
+	lineageTag: dfd1703f-6d51-4bc6-84b8-0e6eb38080b5
+
+	column review_key
+		dataType: int64
+		lineageTag: 5ac30264-3931-4a6b-9835-539ba01cbfa4
+		sourceColumn: review_key
+
+	column workshop_key
+		dataType: string
+		isHidden
+		lineageTag: 4a1b3c8f-a511-4124-9ab8-274ee1431794
+		sourceColumn: workshop_key
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: 1ae994c6-3227-47ca-b933-a9410d8d70b2
+		sourceColumn: region
+
+	column sample_half
+		dataType: string
+		isHidden
+		lineageTag: 195f2a74-fc97-4885-9965-95a7c8edf8dc
+		sourceColumn: sample_half
+
+	column stars
+		dataType: int64
+		lineageTag: d7b1de73-a53b-481c-96e9-53186ca0dd3d
+		sourceColumn: stars
+
+	column year
+		dataType: int64
+		isHidden
+		lineageTag: 72c9b1ce-07ba-4426-a671-02a8d8b507a6
+		sourceColumn: year
+
+	column code
+		dataType: string
+		isHidden
+		lineageTag: 6b0894a4-69ff-46c1-a582-24328adc187e
+		sourceColumn: code
+
+	column is_a
+		dataType: int64
+		lineageTag: 5ce65dc4-dff2-4283-bc8a-ace46ceadbf4
+		sourceColumn: is_a
+
+	column is_d
+		dataType: int64
+		lineageTag: deeb79f3-1e37-41d8-bae4-233d799dbe45
+		sourceColumn: is_d
+
+	column is_a_or_d
+		dataType: int64
+		lineageTag: aa2ad05f-bfb2-48ef-80ea-ae189e29a548
+		sourceColumn: is_a_or_d
+
+	column is_b
+		dataType: int64
+		lineageTag: 93d1f8b4-f6af-42e0-83f2-5ab9f66f2dcc
+		sourceColumn: is_b
+
+	column is_c
+		dataType: int64
+		lineageTag: e3d19bdb-b485-44fb-8be8-6b4cd75095f2
+		sourceColumn: is_c
+
+	column job_type
+		dataType: string
+		isHidden
+		lineageTag: 6c402a14-bb68-4c71-a1a1-e6ef524c9c29
+		sourceColumn: job_type
+
+	column owner_replied
+		dataType: int64
+		lineageTag: 219605a8-d225-4498-934a-c1844354c45a
+		sourceColumn: owner_replied
+
+	column owner_disputes
+		dataType: int64
+		lineageTag: 5d117eb9-8f40-4b9c-9f43-668c805c68c9
+		sourceColumn: owner_disputes
+
+	column flagged_suspicious
+		dataType: int64
+		lineageTag: 504e03cf-f2a4-461d-8469-c54ece728f47
+		sourceColumn: flagged_suspicious
+
+	column coder_unsure
+		dataType: int64
+		lineageTag: 667334f5-3b66-4799-9bbf-1861e6e39487
+		sourceColumn: coder_unsure
+
+	column gemini_code
+		dataType: string
+		lineageTag: dc03cbeb-4ff1-4b9d-96e6-2a658b856481
+		sourceColumn: gemini_code
+
+	column gemini_a_or_d
+		dataType: int64
+		lineageTag: 1a8f26a9-1999-47fd-a7b0-ac33a4728b30
+		sourceColumn: gemini_a_or_d
+
+	column both_coders_a_or_d
+		dataType: int64
+		lineageTag: e8d3b13a-aeca-485b-a952-d964007a73b1
+		sourceColumn: both_coders_a_or_d
+
+	partition fact_review = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_review.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"review_key", Int64.Type}, {"workshop_key", type text}, {"region", type text}, {"sample_half", type text}, {"stars", Int64.Type}, {"year", Int64.Type}, {"code", type text}, {"is_a", Int64.Type}, {"is_d", Int64.Type}, {"is_a_or_d", Int64.Type}, {"is_b", Int64.Type}, {"is_c", Int64.Type}, {"job_type", type text}, {"owner_replied", Int64.Type}, {"owner_disputes", Int64.Type}, {"flagged_suspicious", Int64.Type}, {"coder_unsure", Int64.Type}, {"gemini_code", type text}, {"gemini_a_or_d", Int64.Type}, {"both_coders_a_or_d", Int64.Type}})
+				in
+				    Typed
+

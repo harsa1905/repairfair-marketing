@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RepairFair: itemised quotes drivers approve by text</title>
+<meta name="description" content="RepairFair lets independent car repair workshops send itemised quotes that drivers approve by text, so nothing reaches the bill without their OK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/showcase.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <a class="brand" href="index.html"><img src="assets/img/repairfair-mark.png" alt="">RepairFair</a>
+  <nav aria-label="Pages">
+    <a href="index.html">Case study</a>
+    <a href="product.html" aria-current="page">Product</a>
+    <a href="research.html">Research</a>
+    <a href="go-to-market.html">Go-to-market</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<main class="form">
+  <section class="form-section">
+    <div class="form-hdr form-hdr--3" role="group" aria-label="Product summary">
+      <div class="form-hdr-title">Workshop quote sheet</div>
+      <div class="form-hdr-field"><span class="k">Built for</span><span class="v">Independent workshops (1 to 5 mechanics)</span></div>
+      <div class="form-hdr-field"><span class="k">Status</span><span class="v">Working prototype, not yet available</span></div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h1>Send quotes drivers approve by text</h1>
+        <p class="lede">RepairFair lets workshops send itemised quotes that drivers approve by text, so nothing reaches the bill without their OK. It sits alongside whatever you already use, with nothing to switch.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/harsa1905/repairfair">See the prototype on GitHub</a>
+        </div>
+        <p class="hero-stat">About 1 in 5 negative reviews of Sydney workshops are about bills above the quote, work done without approval, or work the driver felt was not needed. A written OK on every line is meant to stop those arguments at the counter and give you a clear record when someone says they never approved a job.</p>
+      </div>
+
+      <div class="hero-quote">
+        <div class="quote" data-quote>
+          <div class="quote-hdr">Example quote <span>Approve each line</span></div>
+          <div class="quote-line">
+            <div class="quote-line-info">
+              <span class="quote-line-title">Front brake pads (OEM)</span>
+              <small><span class="quote-urgency quote-urgency--now">Needed now</span>, worn to 2 mm (photo attached)</small>
+            </div>
+            <span class="quote-amt">$160</span>
+            <button class="quote-btn" type="button" aria-pressed="true" data-amt="160">Approved</button>
+          </div>
+          <div class="quote-line">
+            <div class="quote-line-info">
+              <span class="quote-line-title">Labour (front brakes)</span>
+              <small><span class="quote-urgency quote-urgency--now">Needed now</span>, 1.5 hrs x $90</small>
+            </div>
+            <span class="quote-amt">$135</span>
+            <button class="quote-btn" type="button" aria-pressed="true" data-amt="135">Approved</button>
+          </div>
+          <div class="quote-line">
+            <div class="quote-line-info">
+              <span class="quote-line-title">Front rotors (pair)</span>
+              <small><span class="quote-urgency quote-urgency--wait">Can wait</span>, 22.4 mm (minimum 22 mm)</small>
+            </div>
+            <span class="quote-amt">$240</span>
+            <button class="quote-btn" type="button" aria-pressed="false" data-amt="240">Approve</button>
+          </div>
+          <div class="quote-line">
+            <div class="quote-line-info">
+              <span class="quote-line-title">Brake fluid flush</span>
+              <small><span class="quote-urgency quote-urgency--opt">Optional</span>, last change unknown</small>
+            </div>
+            <span class="quote-amt">$90</span>
+            <button class="quote-btn" type="button" aria-pressed="false" data-amt="90">Approve</button>
+          </div>
+          <div class="quote-total">
+            <span>Approved total</span>
+            <span data-quote-total aria-live="polite">$295</span>
+          </div>
+        </div>
+        <p class="quote-note">An example quote, not a real job. Tap a line to approve or undo it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" aria-labelledby="demo">
+    <div class="demo">
+      <div class="demo-media">
+        <video controls playsinline preload="none" poster="assets/img/demo-poster.jpg" width="1920" height="1080" aria-describedby="demo-note">
+          <source src="assets/video/demo-45s.mp4" type="video/mp4">
+          <a href="assets/video/demo-45s.mp4">Download the 45-second demo (MP4, 5 MB)</a>
+        </video>
+      </div>
+      <div class="demo-text">
+        <h2 id="demo">See it in 45 seconds</h2>
+        <p>The workshop side and the driver's phone, side by side: a quote built and checked, sent as a text link, and approved line by line.</p>
+        <p class="demo-note" id="demo-note">Recorded in the prototype's demo mode, so names, prices and texts are illustrative. The voiceover is an AI voice made with ElevenLabs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" aria-labelledby="how-it-works">
+    <h2 id="how-it-works">How a job moves</h2>
+    <p class="sub">Five steps from rough notes to a final bill, with no app for the driver to download.</p>
+    <ol class="ruled-grid ruled-grid--5">
+      <li>
+        <span class="rk">Notes in</span>
+        <p>Type rough notes or dictate a voice note. AI drafting is optional; parts and labour stay itemised (hours x rate).</p>
+      </li>
+      <li>
+        <span class="rk">Mechanic check</span>
+        <p>Set urgency and part tiers (Used, Economy, OEM, Premium). AI never invents prices or parts; sending locks until gaps are filled from your price book and needed-now items have a photo or measurement.</p>
+      </li>
+      <li>
+        <span class="rk">Driver approves</span>
+        <p>The driver opens a text link, reads a plain-English reason for each line, and approves item by item. Chinese and Vietnamese views keep English as the record.</p>
+      </li>
+      <li>
+        <span class="rk">Mid-job extras</span>
+        <p>Extra work found on the hoist goes through the same text approval instead of a hurried call. Every OK is timestamped in searchable history.</p>
+      </li>
+      <li>
+        <span class="rk">Approved invoice</span>
+        <p>The invoice builds from approved lines only, with no retyping. Skipped items become timed follow-up reminders.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="form-section" aria-labelledby="screens">
+    <h2 id="screens">Inside the prototype</h2>
+    <p class="sub">Real screens from the working prototype (click any screen to open full size). Names, vehicles and prices shown are illustrative.</p>
+    <div class="shots shots--3">
+      <figure class="shot">
+        <a href="assets/img/01-draft.png" target="_blank" rel="noopener">
+          <img src="assets/img/01-draft.png" alt="Prototype showing a drafted front brake quote on the workshop phone beside a driver phone waiting for the text link." width="2880" height="1800" loading="lazy">
+        </a>
+        <figcaption>Workshop draft with itemised parts and labour, flagged gaps to confirm, and a photo or measurement on needed-now items.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="assets/img/07-extra.png" target="_blank" rel="noopener">
+          <img src="assets/img/07-extra.png" alt="Prototype showing an approved initial quote on the workshop phone and a mid-job rear brake hose extra awaiting approval on the driver phone." width="2880" height="1800" loading="lazy">
+        </a>
+        <figcaption>Mid-job extra sent as a separate text approval with part options and Approve, Decline or Call me buttons.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="assets/img/10-history.png" target="_blank" rel="noopener">
+          <img src="assets/img/10-history.png" alt="Prototype showing searchable job history with timestamped approvals on the workshop phone and the final bill matching approved lines on the driver phone." width="2880" height="1800" loading="lazy">
+        </a>
+        <figcaption>Searchable job history where every approval stays timestamped and the final bill matches approved lines only.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="form-section" aria-labelledby="pricing">
+    <h2 id="pricing">Free to start</h2>
+    <p class="sub">Planned pricing for independent workshops. Drivers never pay, and workshops cannot pay for ranking.</p>
+    <ul class="ruled-grid ruled-grid--2">
+      <li>
+        <span class="rk">Free</span>
+        <p>Free for up to about 20 quotes a month. Use it alongside paper job cards, phone calls or your current workshop software, with nothing to switch.</p>
+      </li>
+      <li>
+        <span class="rk">Pro ($49 a month)</span>
+        <p>Unlimited quotes, AI drafting from rough notes or voice notes, photo attachments and Xero sync.</p>
+      </li>
+    </ul>
+    <div class="sign-off">
+      <span>Planned pricing. RepairFair is a working prototype, not yet available.</span>
+      <a class="btn btn-primary" href="https://github.com/harsa1905/repairfair">See the prototype on GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>RepairFair is a working prototype, not yet available.</span>
+  <span class="site-footer-links">
+    <a href="https://github.com/harsa1905/repairfair">See the prototype on GitHub</a>
+    <a href="https://www.linkedin.com/in/harsameep-khurana">LinkedIn</a>
+  </span>
+</footer>
+
+<script src="assets/js/showcase.js" defer></script>
+</body>
+</html>

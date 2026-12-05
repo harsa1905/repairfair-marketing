@@ -1,0 +1,7 @@
+region,workshops_found,independents,light_vehicles,vehicles_per_listed_workshop,median_others_within_2km,sampled_workshops,a_or_d_low,a_or_d_high
+Inner West,96,93,207155,2158,26.0,29,0.137,0.246
+East,46,45,135848,2953,19.0,25,0.258,0.383
+North,90,86,290701,3230,13.0,30,0.088,0.205
+South,105,98,385017,3667,24,30,0.114,0.212
+West,140,137,582094,4158,26.0,30,0.074,0.177
+South-West,130,123,546282,4202,19.0,30,0.119,0.244

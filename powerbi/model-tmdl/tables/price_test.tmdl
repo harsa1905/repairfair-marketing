@@ -1,0 +1,77 @@
+/// Unit economics at each test price (ex GST, per workshop). From research/gtm/unit_economics.xlsx via model/export_unit_economics.py. Planning aid with placeholder costs, not a forecast.
+table price_test
+	lineageTag: 8a90e356-3981-44c6-8301-0e6e9a2f710e
+
+	column price_label
+		dataType: string
+		lineageTag: 84bc37c1-84dc-4ed3-8201-93d096a51f18
+		summarizeBy: none
+		sourceColumn: price_label
+		sortByColumn: sort
+
+	column price
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 0880bc30-ad49-41f9-86ec-c86a9727304c
+		summarizeBy: none
+		sourceColumn: price
+
+	column cost_to_serve
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 938bd19e-d8d4-42b0-9ad0-f38d67457fdd
+		summarizeBy: sum
+		sourceColumn: cost_to_serve
+
+	column margin
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: f9e07358-70c5-4b0d-8612-e699f4b59311
+		summarizeBy: sum
+		sourceColumn: margin
+
+	column margin_share
+		dataType: double
+		formatString: 0%
+		lineageTag: 35bc2607-86e9-462e-a99c-8cf9989ee771
+		summarizeBy: none
+		sourceColumn: margin_share
+
+	column payback_months
+		dataType: double
+		formatString: 0.0
+		lineageTag: ee2c29c7-ec8c-45d8-9f0e-b7bdddd08722
+		summarizeBy: sum
+		sourceColumn: payback_months
+
+	column payback_months_cash
+		dataType: double
+		formatString: 0.0
+		lineageTag: ba365f1f-4189-4d2e-9d5e-641bd8c481c3
+		summarizeBy: sum
+		sourceColumn: payback_months_cash
+
+	column lifetime_to_cost_to_win
+		dataType: double
+		formatString: 0.0"x"
+		lineageTag: 790e6018-d89d-4236-b9c9-c923fa552af6
+		summarizeBy: none
+		sourceColumn: lifetime_to_cost_to_win
+
+	column sort
+		dataType: int64
+		lineageTag: a5ede6db-b93e-4dd3-aa0d-93de4e0f8521
+		summarizeBy: none
+		sourceColumn: sort
+		isHidden
+
+	partition price_test = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "price_test.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"price_label", type text}, {"price", type number}, {"cost_to_serve", type number}, {"margin", type number}, {"margin_share", type number}, {"payback_months", type number}, {"payback_months_cash", type number}, {"lifetime_to_cost_to_win", type number}, {"sort", Int64.Type}})
+				in
+				    Typed
+

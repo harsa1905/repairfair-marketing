@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RepairFair: live dashboard</title>
+<meta name="description" content="Live seven-page dashboard built from the Sydney workshop review study, ABS market data, region scoring, unit economics and Google Trends.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/showcase.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <a class="brand" href="index.html"><img src="assets/img/repairfair-mark.png" alt="">RepairFair</a>
+  <nav aria-label="Pages">
+    <a href="index.html">Case study</a>
+    <a href="product.html">Product</a>
+    <a href="research.html">Research</a>
+    <a href="go-to-market.html">Go-to-market</a>
+    <a href="dashboard.html" aria-current="page">Dashboard</a>
+  </nav>
+</header>
+
+<main class="form">
+  <section class="form-section">
+    <div class="form-hdr" role="group" aria-label="Dashboard details">
+      <div class="form-hdr-title">Live dashboard</div>
+      <div class="form-hdr-field"><span class="k">Pages</span><span class="v num">7 report pages</span></div>
+      <div class="form-hdr-field"><span class="k">Data</span><span class="v">Aggregates and anonymised keys</span></div>
+      <div class="form-hdr-field"><span class="k">Opens in</span><span class="v">Power BI Desktop</span></div>
+    </div>
+
+    <h1>Seven pages from the reviews, the market and the models</h1>
+    <p class="lede">The dashboard below is live and runs directly from the same anonymised CSVs, with no workshop names, place IDs or review text. Download the .pbix file for the full Power BI Desktop version and all measures behind each number.</p>
+
+    <div class="download-box">
+      <div>
+        <strong>RepairFair Power BI report</strong>
+        <span class="ds">RepairFair.pbix, <span class="num" id="pbix-size">210 KB</span>. Opens in Power BI Desktop, which is free for Windows.</span>
+      </div>
+      <a class="btn btn-primary" href="powerbi/RepairFair.pbix" download>Download the .pbix</a>
+    </div>
+  </section>
+
+  <section class="form-section" aria-label="Live dashboard">
+    <div id="dash-error" class="dash-message" role="alert" hidden></div>
+    <p id="dash-loading" class="dash-loading">Loading dashboard data...</p>
+
+    <div id="dash-app" class="dash-app" hidden>
+      <div class="dash-tabs" role="tablist" aria-label="Report pages">
+        <button type="button" class="dash-tab" role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" tabindex="0">Overview</button>
+        <button type="button" class="dash-tab" role="tab" id="tab-wrong" aria-selected="false" aria-controls="panel-wrong" tabindex="-1">Where it goes wrong</button>
+        <button type="button" class="dash-tab" role="tab" id="tab-market" aria-selected="false" aria-controls="panel-market" tabindex="-1">Workshops and market</button>
+        <button type="button" class="dash-tab" role="tab" id="tab-repairfair" aria-selected="false" aria-controls="panel-repairfair" tabindex="-1">What it means for RepairFair</button>
+        <button type="button" class="dash-tab" role="tab" id="tab-start" aria-selected="false" aria-controls="panel-start" tabindex="-1">Where to start</button>
+        <button type="button" class="dash-tab" role="tab" id="tab-price" aria-selected="false" aria-controls="panel-price" tabindex="-1">Price and messaging</button>
+        <button type="button" class="dash-tab" role="tab" id="tab-search" aria-selected="false" aria-controls="panel-search" tabindex="-1">What people search for</button>
+      </div>
+
+      <div id="dash-filters" class="dash-filters" role="region" aria-label="Review filters">
+        <div class="dash-filter">
+          <label for="filter-region">Region</label>
+          <select id="filter-region">
+            <option value="all">All</option>
+            <option value="East">East</option>
+            <option value="Inner West">Inner West</option>
+            <option value="North">North</option>
+            <option value="South">South</option>
+            <option value="South-West">South-West</option>
+            <option value="West">West</option>
+          </select>
+        </div>
+        <div class="dash-filter">
+          <label for="filter-year">Reviews from</label>
+          <select id="filter-year">
+            <option value="all">All years</option>
+            <option value="before2022">Before 2022</option>
+            <option value="from2022">2022 on</option>
+          </select>
+        </div>
+        <div class="dash-filter">
+          <label for="filter-half">Sample half</label>
+          <select id="filter-half">
+            <option value="all">Both</option>
+            <option value="original">Original</option>
+            <option value="new">New</option>
+          </select>
+        </div>
+        <div id="filter-job-wrap" class="dash-filter" hidden>
+          <label for="filter-job">Job type</label>
+          <select id="filter-job">
+            <option value="all">All</option>
+            <option value="inspection">Inspection</option>
+            <option value="repair">Repair</option>
+            <option value="service">Service</option>
+            <option value="unclear">Unclear</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="dash-filter dash-filter--action">
+          <button type="button" id="filter-reset" class="btn btn-secondary dash-btn-sm">Reset filters</button>
+        </div>
+      </div>
+
+      <div id="panel-overview" class="dash-panel" role="tabpanel" aria-labelledby="tab-overview">
+        <div class="dash-panel-hdr">
+          <h2>About 1 in 5 negative reviews were about bills above the quote, work done without approval, or work the driver felt wasn't needed</h2>
+          <p class="sub">1,754 coded reviews from 174 workshops: 18.9% (95% range 16.2% to 21.4%), with the two AI coders agreeing on 97.0%. Filter by region, sample half and review year.</p>
+        </div>
+        <div id="overview-kpis" class="dash-kpis dash-kpis--5"></div>
+        <div class="cols cols--equal dash-grid">
+          <figure class="chart-box" id="chart-overview-codes"></figure>
+          <figure class="chart-box" id="chart-overview-topics"></figure>
+        </div>
+      </div>
+
+      <div id="panel-wrong" class="dash-panel" role="tabpanel" aria-labelledby="tab-wrong" hidden>
+        <div class="dash-panel-hdr">
+          <h2>Inspections produce more of these complaints than any other job, and almost half are about something a photo could show</h2>
+          <p class="sub">331 reviews about a surprise bill or unneeded work; 45.4% of the "not needed" complaints came from inspections, and 46.5% are about something a photo could show. Pick a job type to see which items drive it.</p>
+        </div>
+        <div id="wrong-kpis" class="dash-kpis dash-kpis--3"></div>
+        <div class="cols cols--equal dash-grid">
+          <figure class="chart-box" id="chart-wrong-jobs"></figure>
+          <figure class="chart-box" id="chart-wrong-items"></figure>
+        </div>
+      </div>
+
+      <div id="panel-market" class="dash-panel" role="tabpanel" aria-labelledby="tab-market" hidden>
+        <div class="dash-panel-hdr">
+          <h2>The East stands out, and even workshops rated 4.5 stars or more get these reviews</h2>
+          <p class="sub">65 of 109 top-rated workshops had at least one. Shares by region and by banded Google rating, 607 listed workshops, and owner replies to 43.6% of negative reviews.</p>
+        </div>
+        <div id="market-kpis" class="dash-kpis dash-kpis--4"></div>
+        <div class="cols cols--equal dash-grid">
+          <figure class="chart-box" id="chart-market-regions"></figure>
+          <figure class="chart-box" id="chart-market-ratings"></figure>
+        </div>
+        <div class="dash-block">
+          <h3>Market by region</h3>
+          <p class="dash-chart-sub">Listed workshops, independents, registered light vehicles per listed workshop and median nearby workshops within 2 km.</p>
+          <div class="scroll-x" id="table-market-regions"></div>
+        </div>
+      </div>
+
+      <div id="panel-repairfair" class="dash-panel" role="tabpanel" aria-labelledby="tab-repairfair" hidden>
+        <div class="dash-panel-hdr">
+          <h2>Three ideas for the prototype that come from the findings</h2>
+          <p class="sub">Inspection mode, approval of any price change, and evidence for owner replies, labelled as ideas rather than features. Includes an illustrative revenue view, not a forecast.</p>
+        </div>
+        <div class="dash-ideas">
+          <div class="dash-ideas-hdr">
+            <span>Ideas from the research</span>
+            <span>Ideas for the prototype, not built features</span>
+          </div>
+          <ul class="ruled-list dash-ideas-list">
+            <li>
+              <span class="rk">Inspection mode <small class="dash-tag">Idea</small></span>
+              <p>A pass/fail checklist with a photo for each failed item, sent to the driver before any work.</p>
+            </li>
+            <li>
+              <span class="rk">Approve the variation <small class="dash-tag">Idea</small></span>
+              <p>Any change to the price needs the driver's tap before the extra work starts.</p>
+            </li>
+            <li>
+              <span class="rk">Evidence for replies <small class="dash-tag">Idea</small></span>
+              <p>The approval record and photos give the owner something to point to in a reply.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="dash-rev">
+          <div class="dash-rev-hdr">
+            <h3>Illustrative, not a forecast</h3>
+            <p class="dash-chart-sub">Share of the 607 listed workshops across the six Sydney regions paying $49 a month.</p>
+          </div>
+          <div class="dash-rev-controls">
+            <label for="rev-share">Share of 607 listed workshops paying $49 a month</label>
+            <select id="rev-share">
+              <option value="0.02">2%</option>
+              <option value="0.05" selected>5%</option>
+              <option value="0.10">10%</option>
+            </select>
+          </div>
+          <div id="rev-kpis" class="dash-kpis dash-kpis--3"></div>
+        </div>
+      </div>
+
+      <div id="panel-start" class="dash-panel" role="tabpanel" aria-labelledby="tab-start" hidden>
+        <div class="dash-panel-hdr">
+          <h2>The Inner West is the clearest place to start; second place depends on what you value</h2>
+          <p class="sub">The Inner West makes the top two in 89% of 286 weightings of complaint share, crowding, independents and walkability, with each region's score split into its four parts.</p>
+        </div>
+        <div class="cols cols--equal dash-grid">
+          <figure class="chart-box" id="chart-start-top2"></figure>
+          <div class="dash-weights">
+            <div class="dash-weights-top">
+              <div>
+                <h3>Adjust the four weights</h3>
+                <p class="dash-chart-sub">Each slider moves from 0 to 1 in steps of 0.05 and re-ranks the regions below. Sum of weights: <strong class="num" id="weights-sum">1.00</strong>.</p>
+              </div>
+              <button type="button" id="weights-reset" class="btn btn-secondary dash-btn-sm">Reset weights</button>
+            </div>
+            <div class="dash-slider-grid">
+              <div class="dash-slider">
+                <div class="dash-slider-row">
+                  <label for="w-pain"><span class="dash-swatch dash-seg--pain" aria-hidden="true"></span>Complaint share</label>
+                  <span class="num" id="w-pain-val">0.35</span>
+                </div>
+                <input id="w-pain" class="calc-range" type="range" min="0" max="1" step="0.05" value="0.35">
+              </div>
+              <div class="dash-slider">
+                <div class="dash-slider-row">
+                  <label for="w-crowding"><span class="dash-swatch dash-seg--crowding" aria-hidden="true"></span>Crowding</label>
+                  <span class="num" id="w-crowding-val">0.20</span>
+                </div>
+                <input id="w-crowding" class="calc-range" type="range" min="0" max="1" step="0.05" value="0.20">
+              </div>
+              <div class="dash-slider">
+                <div class="dash-slider-row">
+                  <label for="w-targets"><span class="dash-swatch dash-seg--targets" aria-hidden="true"></span>Independents</label>
+                  <span class="num" id="w-targets-val">0.20</span>
+                </div>
+                <input id="w-targets" class="calc-range" type="range" min="0" max="1" step="0.05" value="0.20">
+              </div>
+              <div class="dash-slider">
+                <div class="dash-slider-row">
+                  <label for="w-walkable"><span class="dash-swatch dash-seg--walkable" aria-hidden="true"></span>Walkability</label>
+                  <span class="num" id="w-walkable-val">0.25</span>
+                </div>
+                <input id="w-walkable" class="calc-range" type="range" min="0" max="1" step="0.05" value="0.25">
+              </div>
+            </div>
+          </div>
+        </div>
+        <figure class="chart-box dash-block" id="chart-start-stacked"></figure>
+      </div>
+
+      <div id="panel-price" class="dash-panel" role="tabpanel" aria-labelledby="tab-price" hidden>
+        <div class="dash-panel-hdr">
+          <h2>Sending the quote from the workshop's own phone cuts the cost of serving a busy shop to about $7 a month</h2>
+          <p class="sub">$6.86 a month against $22.50 when every message goes by text. Margin at $49 is $40.98, about 29.6 months to earn back the cost to win one workshop. Placeholder costs, not results.</p>
+        </div>
+        <div id="price-kpis" class="dash-kpis dash-kpis--4"></div>
+        <div class="cols cols--equal dash-grid">
+          <figure class="chart-box" id="chart-price-setups"></figure>
+          <figure class="chart-box" id="chart-price-margin"></figure>
+        </div>
+        <figure class="chart-box dash-block" id="chart-price-payback"></figure>
+        <div class="dash-calc-link">
+          <span>Placeholder costs from the unit economics model, not live results.</span>
+          <a href="go-to-market.html#calculator">Try your own numbers in the calculator</a>
+        </div>
+      </div>
+
+      <div id="panel-search" class="dash-panel" role="tabpanel" aria-labelledby="tab-search" hidden>
+        <div class="dash-panel-hdr">
+          <h2>Drivers search for mechanics all year and almost never for complaints; owners hardly search for software</h2>
+          <p class="sub">Google Trends: searches for "mechanic" and "car service" stay within about 8% of their average all year, "mobile mechanic" scores 93 against 100 for "mechanic near me", and owner software searches sit near zero.</p>
+        </div>
+        <figure class="chart-box" id="chart-search-season"></figure>
+        <div class="cols cols--equal dash-grid">
+          <figure class="chart-box" id="chart-search-related"></figure>
+          <div class="dash-compare-stack">
+            <figure class="chart-box" id="chart-search-drivers"></figure>
+            <figure class="chart-box" id="chart-search-owners"></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sign-off sign-off--standalone">
+      <span>Review figures: AI-coded; spot-checked by a person on 60 reviews. Sources: powerbi/data/*.csv, data/review_model.json, data/region_score.json, research/gtm/unit_economics.xlsx and Google Trends (AU and NSW).</span>
+      <a href="research.html">Read the full study</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>RepairFair is a working prototype, not yet available.</span>
+  <span class="site-footer-links">
+    <a href="https://github.com/harsa1905/repairfair">See the prototype on GitHub</a>
+    <a href="https://www.linkedin.com/in/harsameep-khurana">LinkedIn</a>
+  </span>
+</footer>
+
+<script src="assets/js/showcase.js" defer></script>
+<script src="assets/js/dashboard.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+table dim_year
+	lineageTag: 915458b3-9555-4628-af15-97848e45c4dd
+
+	column year
+		dataType: int64
+		lineageTag: e861c734-191e-413b-aa7e-b3a13e34aace
+		summarizeBy: none
+		sourceColumn: year
+
+	column from_2022_on
+		dataType: int64
+		isHidden
+		lineageTag: 268d956f-18a4-44c3-9c32-3ec2658b3310
+		summarizeBy: none
+		sourceColumn: from_2022_on
+
+	column Period = IF ( dim_year[from_2022_on] = 1, "2022 on", "Before 2022" )
+		dataType: string
+		lineageTag: de5cef89-2ae9-4610-8545-48ad28ca9dc3
+		sortByColumn: from_2022_on
+
+	partition dim_year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_year.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"year", Int64.Type}, {"from_2022_on", Int64.Type}})
+				in
+				    Typed
+

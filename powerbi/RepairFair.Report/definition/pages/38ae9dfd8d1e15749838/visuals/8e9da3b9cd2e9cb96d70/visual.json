@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "8e9da3b9cd2e9cb96d70",
+  "position": {
+    "x": 30,
+    "y": 130,
+    "z": 3,
+    "height": 150,
+    "width": 1860,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Top rated with A or D"
+                }
+              },
+              "queryRef": "_Measures.Top rated with A or D",
+              "nativeQueryRef": "Top rated with A or D",
+              "displayName": "Workshops rated 4.5+ with at least one such review"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Workshops found"
+                }
+              },
+              "queryRef": "_Measures.Workshops found",
+              "nativeQueryRef": "Workshops found",
+              "displayName": "Workshops listed in the six regions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Owner reply rate"
+                }
+              },
+              "queryRef": "_Measures.Owner reply rate",
+              "nativeQueryRef": "Owner reply rate",
+              "displayName": "Reviews with an owner reply"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Owner disputes"
+                }
+              },
+              "queryRef": "_Measures.Owner disputes",
+              "nativeQueryRef": "Owner disputes",
+              "displayName": "Owner replies disputing the customer"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

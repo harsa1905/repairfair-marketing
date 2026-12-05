@@ -1,0 +1,176 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4c5a5f27e53793948d53",
+  "position": {
+    "x": 30,
+    "y": 720,
+    "z": 5,
+    "height": 170,
+    "width": 1860,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "price_test"
+                    }
+                  },
+                  "Property": "price_label"
+                }
+              },
+              "queryRef": "price_test.price_label",
+              "nativeQueryRef": "price_label",
+              "active": true,
+              "displayName": "Price a month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Margin a month"
+                }
+              },
+              "queryRef": "_Measures.Margin a month",
+              "nativeQueryRef": "Margin a month",
+              "active": false,
+              "displayName": "Margin a month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "price_test"
+                    }
+                  },
+                  "Property": "margin_share"
+                }
+              },
+              "queryRef": "price_test.margin_share",
+              "nativeQueryRef": "margin_share",
+              "active": true,
+              "displayName": "Margin as a share of price"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Months to pay back"
+                }
+              },
+              "queryRef": "_Measures.Months to pay back",
+              "nativeQueryRef": "Months to pay back",
+              "active": false,
+              "displayName": "Months to pay back, with founder time"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Months to pay back, cash only"
+                }
+              },
+              "queryRef": "_Measures.Months to pay back, cash only",
+              "nativeQueryRef": "Months to pay back, cash only",
+              "active": false,
+              "displayName": "Months to pay back, cash only"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "price_test"
+                    }
+                  },
+                  "Property": "lifetime_to_cost_to_win"
+                }
+              },
+              "queryRef": "price_test.lifetime_to_cost_to_win",
+              "nativeQueryRef": "lifetime_to_cost_to_win",
+              "active": true,
+              "displayName": "Lifetime margin / cost to win"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Each test price'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cost to win one paying workshop: about $1,200 counting founder time at $35 an hour, about $60 cash.'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

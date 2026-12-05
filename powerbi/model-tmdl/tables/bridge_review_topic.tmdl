@@ -1,0 +1,25 @@
+table bridge_review_topic
+	lineageTag: 6b4ea02e-ed06-4be7-9a57-a43735b00fa4
+
+	column review_key
+		dataType: int64
+		isHidden
+		lineageTag: ea7e05d9-d240-4703-8db8-7fe26845d506
+		sourceColumn: review_key
+
+	column topic_code
+		dataType: string
+		isHidden
+		lineageTag: 717b5ac8-7292-49cc-b166-ec3f77368691
+		sourceColumn: topic_code
+
+	partition bridge_review_topic = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "bridge_review_topic.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"review_key", Int64.Type}, {"topic_code", type text}})
+				in
+				    Typed
+

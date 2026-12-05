@@ -1,0 +1,30 @@
+table dim_job_type
+	lineageTag: 1c99a92a-e3e8-4983-bb7c-35cff91fa0a5
+
+	column job_type
+		dataType: string
+		lineageTag: 8921ce80-a5ba-45a8-9293-f4c5b9906d38
+		sourceColumn: job_type
+		sortByColumn: job_order
+
+	column job_order
+		dataType: int64
+		isHidden
+		lineageTag: 154996cd-1cc4-4e48-bbf3-e92d3b94e533
+		sourceColumn: job_order
+
+	column app_feature
+		dataType: string
+		lineageTag: 19aa6e8a-e570-4d21-aa0b-67d63fd638f2
+		sourceColumn: app_feature
+
+	partition dim_job_type = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_job_type.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"job_type", type text}, {"job_order", Int64.Type}, {"app_feature", type text}})
+				in
+				    Typed
+

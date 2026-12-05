@@ -1,0 +1,308 @@
+/// Holds all measures
+table _Measures
+	lineageTag: b10d3799-30ef-4de2-aae1-4ad0797bc1e4
+
+	measure Reviews = COUNTROWS ( fact_review )
+		formatString: #,0
+		displayFolder: Core
+		lineageTag: a2d23eb1-91d6-43f0-9643-c49ae6a84ab3
+
+	measure Workshops = DISTINCTCOUNT ( fact_review[workshop_key] )
+		formatString: #,0
+		displayFolder: Core
+		lineageTag: bd92eb52-926c-4588-a722-d8c5fe5334cf
+
+	measure 'A or D reviews' = SUM ( fact_review[is_a_or_d] )
+		formatString: #,0
+		displayFolder: Core
+		lineageTag: 55dce175-b869-4cc0-b812-2dc41b45b041
+
+	/// Share of coded negative reviews about a bill above the quote, work without approval (A) or work not needed (D)
+	measure 'A or D share' = DIVIDE ( [A or D reviews], [Reviews] )
+		formatString: 0.0%
+		displayFolder: Core
+		lineageTag: 0ece3cbe-895c-4ce4-b000-bea95755f641
+
+	measure 'A share' = DIVIDE ( SUM ( fact_review[is_a] ), [Reviews] )
+		formatString: 0.0%
+		displayFolder: Core
+		lineageTag: 9ff0d573-d5b2-40ed-8e28-81fb4d432195
+
+	measure 'D share' = DIVIDE ( SUM ( fact_review[is_d] ), [Reviews] )
+		formatString: 0.0%
+		displayFolder: Core
+		lineageTag: 3207b9f5-e765-4066-b8f2-2aa08cb50cf2
+
+	measure 'B share' = DIVIDE ( SUM ( fact_review[is_b] ), [Reviews] )
+		formatString: 0.0%
+		displayFolder: Core
+		lineageTag: 0303b3f5-50f7-4f66-a163-f1f22fa0e658
+
+	/// Stricter count: Claude and Gemini both coded A or D
+	measure 'Both coders share' = DIVIDE ( SUM ( fact_review[both_coders_a_or_d] ), [Reviews] )
+		formatString: 0.0%
+		displayFolder: Checks
+		lineageTag: 653e72a8-f2c9-493a-a9a5-33aa57a2e3bf
+
+	measure 'Coder agreement' =
+			DIVIDE (
+			    COUNTROWS ( FILTER ( fact_review, fact_review[gemini_a_or_d] = fact_review[is_a_or_d] ) ),
+			    [Reviews]
+			)
+		formatString: 0.0%
+		displayFolder: Checks
+		lineageTag: af4cbbc6-1bb3-4209-be8d-db72353ccfcc
+
+	/// Each workshop counts once
+	measure 'Workshop average share' =
+			AVERAGEX (
+			    FILTER ( VALUES ( dim_workshop[workshop_key] ), [Reviews] > 0 ),
+			    [A or D share]
+			)
+		formatString: 0.0%
+		displayFolder: Checks
+		lineageTag: d8d695e3-0252-4cd4-8029-8ed9b457094f
+
+	measure 'Workshops with A or D' = CALCULATE ( [Workshops], fact_review[is_a_or_d] = 1 )
+		formatString: #,0
+		displayFolder: Workshops
+		lineageTag: be6be8e8-6962-457a-abc8-2023ad0a9f10
+
+	measure 'Top rated with A or D' =
+			VAR TopRated =
+			    CALCULATETABLE ( VALUES ( dim_workshop[workshop_key] ), dim_workshop[rating_band] = "4.5 and above" )
+			RETURN
+			    FORMAT ( CALCULATE ( [Workshops with A or D], TopRated ), "0" ) & " of "
+			        & FORMAT ( COUNTROWS ( TopRated ), "0" )
+		displayFolder: Workshops
+		lineageTag: 6e1c0e0b-d826-418a-a053-fad2b4ea1caf
+
+	/// Share of reviews mentioning the topic; a review can have several
+	measure 'Topic share' =
+			DIVIDE (
+			    DISTINCTCOUNT ( bridge_review_topic[review_key] ),
+			    CALCULATE ( [Reviews], REMOVEFILTERS ( dim_topic ) )
+			)
+		formatString: 0.0%
+		displayFolder: Topics and items
+		lineageTag: 28d95698-de93-4f59-b925-6a9def1109bc
+
+	measure 'Item share of A or D' =
+			DIVIDE (
+			    DISTINCTCOUNT ( fact_disputed_item[review_key] ),
+			    CALCULATE ( [A or D reviews], REMOVEFILTERS ( dim_item ) )
+			)
+		formatString: 0.0%
+		displayFolder: Topics and items
+		lineageTag: 4105c24c-9323-41b1-ad23-95f3c904a70d
+
+	/// A or D reviews about something a photo could show
+	measure 'Photo provable share' = CALCULATE ( [Item share of A or D], dim_item[photo_provable] = 1 )
+		formatString: 0.0%
+		displayFolder: Topics and items
+		lineageTag: 32cab105-6eaa-4b9c-a8df-6508ed2f564a
+
+	measure 'D from inspections' =
+			DIVIDE (
+			    CALCULATE ( SUM ( fact_review[is_d] ), dim_job_type[job_type] = "inspection" ),
+			    CALCULATE ( SUM ( fact_review[is_d] ), REMOVEFILTERS ( dim_job_type ) )
+			)
+		formatString: 0.0%
+		displayFolder: Topics and items
+		lineageTag: 24a27222-e6c8-4a38-9886-c99d126ad8ca
+
+	measure 'Owner reply rate' = AVERAGE ( fact_review[owner_replied] )
+		formatString: 0.0%
+		displayFolder: Owners
+		lineageTag: 87bd790c-3948-419c-aa62-b795a8f71225
+
+	measure 'Owner disputes' = SUM ( fact_review[owner_disputes] )
+		formatString: #,0
+		displayFolder: Owners
+		lineageTag: 14d95a5a-ba10-436f-8148-2fc084fb9ff3
+
+	/// 95% range from the workshop bootstrap in Python
+	measure 'Headline range' =
+			VAR lo = LOOKUPVALUE ( ranges[low_95], ranges[scope], "All reviews" )
+			VAR hi = LOOKUPVALUE ( ranges[high_95], ranges[scope], "All reviews" )
+			RETURN FORMAT ( lo, "0.0%" ) & " to " & FORMAT ( hi, "0.0%" )
+		displayFolder: Ranges
+		lineageTag: f40b48bb-eb35-478b-8a9d-1d5278792730
+
+	measure 'Region range low' = MAX ( dim_region[a_or_d_low] )
+		formatString: 0.0%
+		displayFolder: Ranges
+		lineageTag: 4660e1f3-15c0-4c19-a405-c9cfbbbefd4d
+
+	measure 'Region range high' = MAX ( dim_region[a_or_d_high] )
+		formatString: 0.0%
+		displayFolder: Ranges
+		lineageTag: aa41922d-f96a-459d-a12e-0826de15ba17
+
+	measure 'Adoption Value' = SELECTEDVALUE ( Adoption[Adoption], 0.05 )
+		formatString: 0%
+		displayFolder: Illustrative revenue
+		lineageTag: 0044e48c-5d06-4be9-8b4d-3e0d7412aa62
+
+	measure 'Workshops found' = SUM ( dim_region[workshops_found] )
+		formatString: #,0
+		displayFolder: Illustrative revenue
+		lineageTag: 5c3c4be4-dc45-4a0e-bf76-afff14c45a44
+
+	measure 'Paying workshops' = ROUND ( [Workshops found] * [Adoption Value], 0 )
+		formatString: #,0
+		displayFolder: Illustrative revenue
+		lineageTag: 4925bc62-92b8-4f67-be38-bf69a8e070a3
+
+	/// Illustrative, not a forecast: $49 a month, Sydney listings found only
+	measure 'Illustrative annual revenue' = [Paying workshops] * 49 * 12
+		formatString: $#,0
+		displayFolder: Illustrative revenue
+		lineageTag: c7a9e1a7-248f-4897-8020-e6ec176cc39e
+
+	/// Same as A or D reviews, but blank instead of 0 so empty categories drop out of charts
+	measure 'A or D reviews (chart)' =
+			VAR n = [A or D reviews]
+			RETURN IF ( n > 0, n )
+		formatString: #,0
+		displayFolder: Core
+		lineageTag: 51a370ba-9c40-44aa-b126-d359a10e3f80
+
+	/// Score with the default weights: complaint share 0.35, crowding 0.20, independents 0.20, walkability 0.25
+	measure 'Region score' = SUM ( region_score[score] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: de8feac3-66e8-417a-aa0f-222d0f00d4ea
+
+	/// Share of 286 weightings in which the region ranks first or second
+	measure 'Top two share' = SUM ( region_score[top2_share] )
+		formatString: 0%
+		displayFolder: Where to start
+		lineageTag: 1dad0930-dff1-4a2e-ad45-4fce8ee5a5dc
+
+	/// Share of 286 weightings in which the region ranks first
+	measure 'Top one share' = SUM ( region_score[top1_share] )
+		formatString: 0%
+		displayFolder: Where to start
+		lineageTag: 4fdeb1f9-34d3-4f6b-bc42-53f6c612e768
+
+	/// Low end of the A or D range, scaled 0 to 1 across regions
+	measure 'Complaint share (scaled)' = SUM ( region_score[pain_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: 02efbd11-5a28-49c0-9087-52b5eac2e86f
+
+	/// Vehicles per listed workshop, reversed and scaled 0 to 1
+	measure 'Crowding (scaled)' = SUM ( region_score[crowding_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: a75e28d1-1389-4d8b-9edb-308ae1e57d17
+
+	/// Independent workshops listed, scaled 0 to 1
+	measure 'Independents (scaled)' = SUM ( region_score[targets_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: 353a6246-f36e-424c-8dd0-850fed5cdd69
+
+	/// Median other workshops within 2 km, scaled 0 to 1
+	measure 'Walkability (scaled)' = SUM ( region_score[walkable_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: 1a74bf88-2ee5-47f6-ae96-598a68acff06
+
+	/// Monthly cost of a busy Pro workshop in the cheapest set-up: quote from the workshop's phone, reminders automatic. Placeholder costs.
+	measure 'Cost to serve a busy shop' = MIN ( messaging_setups[monthly_cost_to_serve] )
+		formatString: \$#,0.00
+		displayFolder: Price and messaging
+		lineageTag: d759dcb1-0de8-426b-85c8-0685431de319
+
+	/// Same workshop if every message went automatically by text at 10c.
+	measure 'Cost to serve, texts only' = MAX ( messaging_setups[monthly_cost_to_serve] )
+		formatString: \$#,0.00
+		displayFolder: Price and messaging
+		lineageTag: 89185a0a-ea4e-4213-a43b-21a402d9745d
+
+	measure 'Monthly cost to serve' = SUM ( messaging_setups[monthly_cost_to_serve] )
+		formatString: \$#,0.00
+		displayFolder: Price and messaging
+		lineageTag: 3f524888-5434-4b61-8d4a-a5698ac61936
+
+	/// Price minus cost to serve and card fees, per paying workshop.
+	measure 'Margin a month' = SUM ( price_test[margin] )
+		formatString: \$#,0.00
+		displayFolder: Price and messaging
+		lineageTag: 5b559568-8934-46d2-8921-2de36cd3e30a
+
+	/// Cost to win a paying workshop (founder time included) divided by monthly margin.
+	measure 'Months to pay back' = SUM ( price_test[payback_months] )
+		formatString: 0.0
+		displayFolder: Price and messaging
+		lineageTag: ad672fc2-54d7-4a1c-9198-76018d38afad
+
+	measure 'Months to pay back, cash only' = SUM ( price_test[payback_months_cash] )
+		formatString: 0.0
+		displayFolder: Price and messaging
+		lineageTag: cc5ed192-6798-4ba5-8698-62d5028e6905
+
+	measure 'Margin at $49' = CALCULATE ( SUM ( price_test[margin] ), price_test[price] = 49 )
+		formatString: \$#,0.00
+		displayFolder: Price and messaging
+		lineageTag: 3ef08c6b-0760-48c2-b715-eb0abc5e4f81
+
+	measure 'Months to pay back at $49' = CALCULATE ( SUM ( price_test[payback_months] ), price_test[price] = 49 )
+		formatString: 0.0
+		displayFolder: Price and messaging
+		lineageTag: 29aaa60b-568a-404d-8793-cbe91d39d07d
+
+	/// Scaled criterion times its default weight (0.35), so the four add up to the region score. Weights from model/region_score.py.
+	measure 'Complaint share points' = 0.35 * SUM ( region_score[pain_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: 3d49a555-014b-4125-bbc3-4fa728a95b88
+
+	/// Scaled criterion times its default weight (0.20), so the four add up to the region score. Weights from model/region_score.py.
+	measure 'Crowding points' = 0.20 * SUM ( region_score[crowding_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: 5252f5a7-333b-44c4-b924-bb91cabd6fd9
+
+	/// Scaled criterion times its default weight (0.20), so the four add up to the region score. Weights from model/region_score.py.
+	measure 'Independents points' = 0.20 * SUM ( region_score[targets_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: b60de4a0-e927-4b2a-aa9c-f953a593a3d2
+
+	/// Scaled criterion times its default weight (0.25), so the four add up to the region score. Weights from model/region_score.py.
+	measure 'Walkability points' = 0.25 * SUM ( region_score[walkable_scaled] )
+		formatString: 0.00
+		displayFolder: Where to start
+		lineageTag: 5bf56768-ea45-4452-a94f-d3b20626ebdd
+
+	/// Average searches in that month as an index: 100 = the term's average week.
+	measure 'Search index' = AVERAGE ( trends_season[search_index] )
+		formatString: 0
+		displayFolder: Search trends
+		lineageTag: d3713172-2fd4-4c4e-bd18-a94c82119739
+
+	/// Google Trends score, 100 = the most searched related query.
+	measure 'Related search score' = SUM ( trends_related[score] )
+		formatString: 0
+		displayFolder: Search trends
+		lineageTag: 939ce9a9-11d7-4895-b15d-024865fa3912
+
+	/// Share of the searches within one comparison.
+	measure 'Share of searches' = SUM ( trends_compare[share] )
+		formatString: 0.0%
+		displayFolder: Search trends
+		lineageTag: 75fbd154-5c52-4ec5-98b0-87f00f03c344
+
+	column placeholder
+		isHidden
+		lineageTag: eef170a5-5dd3-4b2e-9479-c0d1a51d5dc2
+		isNameInferred
+		sourceColumn: [placeholder]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("placeholder", BLANK())
+

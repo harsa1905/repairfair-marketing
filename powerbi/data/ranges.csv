@@ -1,0 +1,11 @@
+scope,measure,point,low_95,high_95
+All reviews,a_or_d,0.189,0.162,0.214
+Both coders agree,a_or_d,0.181,0.156,0.205
+Half: original,a_or_d,0.183,0.146,0.218
+Half: new,a_or_d,0.196,0.163,0.231
+Region: East,a_or_d,0.327,0.258,0.383
+Region: Inner West,a_or_d,0.192,0.137,0.246
+Region: North,a_or_d,0.143,0.088,0.205
+Region: South,a_or_d,0.158,0.114,0.212
+Region: South-West,a_or_d,0.184,0.119,0.244
+Region: West,a_or_d,0.125,0.074,0.177

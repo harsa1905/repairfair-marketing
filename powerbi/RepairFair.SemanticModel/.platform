@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "RepairFair"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4bbe3e51-6b19-4c3a-940e-bfea05ca70f7"
+  }
+}

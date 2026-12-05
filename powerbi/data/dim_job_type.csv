@@ -1,0 +1,7 @@
+job_type,job_order,app_feature
+inspection,1,"Inspection mode: photo per failed item, pass/fail list"
+service,2,Service checklist: extras need a tap to approve
+repair,3,Variation approval: new price before extra work
+other,4,
+unclear,5,
+not coded,6,

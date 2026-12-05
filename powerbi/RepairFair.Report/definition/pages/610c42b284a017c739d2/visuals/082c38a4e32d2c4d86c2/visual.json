@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "082c38a4e32d2c4d86c2",
+  "position": {
+    "x": 30,
+    "y": 130,
+    "z": 2,
+    "height": 150,
+    "width": 1860,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Cost to serve a busy shop"
+                }
+              },
+              "queryRef": "_Measures.Cost to serve a busy shop",
+              "nativeQueryRef": "Cost to serve a busy shop",
+              "displayName": "Cost to serve a busy shop a month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Cost to serve, texts only"
+                }
+              },
+              "queryRef": "_Measures.Cost to serve, texts only",
+              "nativeQueryRef": "Cost to serve, texts only",
+              "displayName": "Same shop, every message by text"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Margin at $49"
+                }
+              },
+              "queryRef": "_Measures.Margin at $49",
+              "nativeQueryRef": "Margin at $49",
+              "displayName": "Margin a month at $49"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Months to pay back at $49"
+                }
+              },
+              "queryRef": "_Measures.Months to pay back at $49",
+              "nativeQueryRef": "Months to pay back at $49",
+              "displayName": "Months to earn back the cost to win one, at $49"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

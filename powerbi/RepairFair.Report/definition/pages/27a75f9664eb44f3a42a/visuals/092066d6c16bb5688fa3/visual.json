@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "092066d6c16bb5688fa3",
+  "position": {
+    "x": 30,
+    "y": 660,
+    "z": 10,
+    "height": 160,
+    "width": 1500,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Workshops found"
+                }
+              },
+              "queryRef": "_Measures.Workshops found",
+              "nativeQueryRef": "Workshops found",
+              "displayName": "Workshops listed in the six regions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Paying workshops"
+                }
+              },
+              "queryRef": "_Measures.Paying workshops",
+              "nativeQueryRef": "Paying workshops",
+              "displayName": "Paying workshops at this share"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Illustrative annual revenue"
+                }
+              },
+              "queryRef": "_Measures.Illustrative annual revenue",
+              "nativeQueryRef": "Illustrative annual revenue",
+              "displayName": "Illustrative annual revenue"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

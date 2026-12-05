@@ -1,0 +1,41 @@
+/// Google Trends, Australia, 5 years of weekly searches: average for each month as an index (100 = that search term's average week). Collected by hand; built by model/analyse_trends.py.
+table trends_season
+	lineageTag: 4d80c17a-eeaf-4dae-b4b0-bb3f39155c9a
+
+	column series
+		dataType: string
+		lineageTag: d1e9b09c-4d44-4b69-943e-80c77290a527
+		summarizeBy: none
+		sourceColumn: series
+
+	column month_num
+		dataType: int64
+		isHidden
+		lineageTag: d87239c9-901b-4d4a-bd1c-08de2ea56e5f
+		summarizeBy: none
+		sourceColumn: month_num
+
+	column month
+		dataType: string
+		lineageTag: 9512e6f2-ea5b-473c-979a-963d576ea56d
+		summarizeBy: none
+		sourceColumn: month
+		sortByColumn: month_num
+
+	column search_index
+		dataType: double
+		formatString: 0
+		lineageTag: 9e71bb87-c368-4366-8fe7-3037a551e2ac
+		summarizeBy: sum
+		sourceColumn: search_index
+
+	partition trends_season = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "trends_season.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"series", type text}, {"month_num", Int64.Type}, {"month", type text}, {"search_index", type number}})
+				in
+				    Typed
+

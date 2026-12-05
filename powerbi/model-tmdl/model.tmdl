@@ -1,0 +1,35 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-CA
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["MCP-PBIModeling"]
+
+ref table bridge_review_topic
+ref table dim_code
+ref table dim_item
+ref table dim_job_type
+ref table dim_region
+ref table dim_topic
+ref table dim_workshop
+ref table dim_year
+ref table fact_disputed_item
+ref table fact_review
+ref table ranges
+ref table _Measures
+ref table Adoption
+ref table region_score
+ref table price_test
+ref table messaging_setups
+ref table trends_season
+ref table trends_related
+ref table trends_compare
+
+ref cultureInfo en-US
+

@@ -1,0 +1,1755 @@
+review_key,workshop_key,region,sample_half,stars,year,code,is_a,is_d,is_a_or_d,is_b,is_c,job_type,owner_replied,owner_disputes,flagged_suspicious,coder_unsure,gemini_code,gemini_a_or_d,both_coders_a_or_d
+1,W116,Inner West,original,1,2020,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+2,W056,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+3,W089,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+4,W033,West,new,1,2022,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+5,W046,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+6,W108,East,new,1,2024,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+7,W141,North,new,1,2024,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+8,W145,North,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+9,W036,South,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+10,W004,South,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+11,W159,South,new,1,2020,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+12,W036,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+13,W145,North,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+14,W014,South-West,new,1,2024,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+15,W119,South-West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+16,W120,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+17,W172,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+18,W125,South,new,1,2022,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+19,W023,East,original,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+20,W008,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+21,W094,South-West,original,2,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+22,W169,South-West,original,2,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+23,W040,Inner West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+24,W105,East,new,2,2022,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+25,W097,East,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+26,W015,West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+27,W087,South,original,1,2026,B+D,0,1,1,1,0,unclear,0,0,0,0,D,1,1
+28,W148,Inner West,original,1,2017,D,0,1,1,0,0,unclear,1,0,0,0,B+D,1,1
+29,W069,West,original,1,2026,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+30,W110,North,new,1,2023,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+31,W095,North,new,2,2023,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+32,W148,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+33,W040,Inner West,original,1,2014,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+34,W109,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+35,W044,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+36,W130,West,new,1,2018,0,0,0,0,0,0,inspection,0,0,0,1,D,1,0
+37,W016,North,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+38,W171,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+39,W138,East,original,1,2014,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+40,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+41,W007,West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+42,W120,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+43,W014,South-West,new,1,2024,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+44,W116,Inner West,original,1,2024,A+D,1,1,1,0,0,repair,1,0,0,0,A+D,1,1
+45,W011,South,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+46,W171,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+47,W004,South,original,1,2024,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+48,W038,East,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+49,W110,North,new,1,2023,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+50,W040,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,D,1,0
+51,W009,East,original,2,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+52,W082,East,new,1,2020,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+53,W004,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+54,W173,South-West,new,1,2017,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+55,W120,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+56,W157,West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+57,W147,South-West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+58,W113,Inner West,new,1,2018,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+59,W025,Inner West,original,1,2025,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+60,W123,South-West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+61,W161,South,original,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+62,W010,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+63,W147,South-West,original,1,2022,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+64,W013,North,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+65,W074,North,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+66,W120,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+67,W162,West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+68,W091,North,original,2,2020,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+69,W044,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+70,W134,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+71,W115,South-West,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+72,W171,South-West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+73,W040,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+74,W050,West,original,1,2025,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+75,W071,South,new,1,2024,D,0,1,1,0,0,repair,1,1,1,0,D,1,1
+76,W007,West,new,1,2026,D,0,1,1,0,0,repair,1,1,1,0,A+D,1,1
+77,W096,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+78,W024,North,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+79,W152,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+80,W070,North,new,1,2022,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+81,W172,West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+82,W007,West,new,1,2019,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+83,W035,South-West,original,1,2023,D,0,1,1,0,0,unclear,1,0,0,0,D,1,1
+84,W145,North,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+85,W069,West,original,1,2020,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+86,W045,Inner West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+87,W029,South,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+88,W154,East,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+89,W047,East,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+90,W034,Inner West,new,1,2024,0,0,0,0,0,0,inspection,0,0,0,1,0,0,0
+91,W038,East,original,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+92,W040,Inner West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+93,W067,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+94,W038,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+95,W040,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+96,W034,Inner West,new,1,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+97,W023,East,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+98,W164,West,original,1,2025,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+99,W093,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+100,W054,West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+101,W038,East,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+102,W016,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+103,W127,South,original,1,2015,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+104,W147,South-West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+105,W162,West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+106,W148,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+107,W013,North,new,2,2021,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+108,W042,South,original,1,2016,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+109,W038,East,original,2,2025,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+110,W123,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+111,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+112,W090,East,original,1,2016,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+113,W047,East,new,2,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+114,W069,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+115,W057,South-West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+116,W092,North,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+117,W011,South,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,1,0,0,0
+118,W036,South,original,1,2026,0,0,0,0,0,0,not coded,1,0,1,0,0,0,0
+119,W072,North,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+120,W130,West,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+121,W119,South-West,new,1,2025,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+122,W075,South,new,1,2023,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+123,W077,North,new,1,2024,0,0,0,0,0,0,inspection,1,1,1,0,0,0,0
+124,W044,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+125,W044,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+126,W010,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+127,W009,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+128,W147,South-West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+129,W149,North,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+130,W042,South,original,1,2022,A,1,0,1,0,0,other,1,0,0,0,A,1,1
+131,W172,West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+132,W012,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+133,W116,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+134,W103,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+135,W040,Inner West,original,1,2014,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+136,W164,West,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+137,W086,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+138,W071,South,new,1,2020,0,0,0,0,0,0,repair,1,0,0,1,0,0,0
+139,W002,Inner West,new,1,2024,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+140,W090,East,original,1,2023,D,0,1,1,0,0,repair,0,0,0,1,0,0,0
+141,W033,West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+142,W060,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+143,W044,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+144,W156,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+145,W097,East,new,1,2020,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+146,W054,West,original,2,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+147,W112,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+148,W010,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+149,W061,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+150,W012,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+151,W040,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+152,W138,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,1,D,1,0
+153,W038,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+154,W027,Inner West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+155,W013,North,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+156,W069,West,original,1,2019,B,0,0,0,1,0,inspection,1,0,0,0,B,0,0
+157,W079,East,original,1,2016,0,0,0,0,0,0,not coded,1,0,0,1,0,0,0
+158,W113,Inner West,new,2,2021,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+159,W016,North,original,2,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+160,W153,North,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+161,W102,South-West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+162,W085,Inner West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+163,W079,East,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+164,W066,South,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+165,W036,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+166,W016,North,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+167,W127,South,original,2,2021,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+168,W055,Inner West,new,1,2025,D,0,1,1,0,0,unclear,1,1,1,0,D,1,1
+169,W023,East,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+170,W051,East,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+171,W038,East,original,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+172,W090,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+173,W097,East,new,1,2019,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+174,W035,South-West,original,1,2024,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+175,W132,Inner West,new,2,2013,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+176,W103,East,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+177,W040,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+178,W035,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+179,W074,North,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+180,W016,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+181,W115,South-West,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+182,W018,West,new,1,2025,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+183,W080,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+184,W129,South-West,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+185,W013,North,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+186,W062,South,new,1,2024,0,0,0,0,0,0,other,1,1,1,0,0,0,0
+187,W004,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+188,W096,West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,1,0,0,0
+189,W005,South-West,new,1,2022,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+190,W053,Inner West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+191,W038,East,original,1,2019,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+192,W007,West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+193,W114,Inner West,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+194,W148,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+195,W173,South-West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+196,W154,East,new,2,2019,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+197,W097,East,new,2,2022,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+198,W097,East,new,1,2022,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+199,W030,East,new,2,2021,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+200,W064,South-West,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+201,W093,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+202,W045,Inner West,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+203,W087,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+204,W023,East,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+205,W151,West,new,1,2026,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+206,W066,South,new,1,2022,0,0,0,0,0,0,service,1,0,0,1,0,0,0
+207,W011,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+208,W140,Inner West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+209,W093,South-West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+210,W164,West,original,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+211,W141,North,new,1,2018,D,0,1,1,0,0,repair,0,0,0,0,0,0,0
+212,W045,Inner West,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,1,0,0,0
+213,W165,South,new,1,2020,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+214,W122,South,new,1,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+215,W147,South-West,original,2,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+216,W143,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,1,B,0,0
+217,W066,South,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+218,W013,North,new,1,2026,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+219,W117,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+220,W066,South,new,1,2026,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+221,W153,North,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+222,W100,North,new,1,2025,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+223,W048,North,original,2,2017,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+224,W086,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+225,W067,South,original,2,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+226,W033,West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+227,W040,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+228,W115,South-West,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+229,W108,East,new,1,2022,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+230,W141,North,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+231,W023,East,original,2,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+232,W090,East,original,1,2026,B,0,0,0,1,0,inspection,0,0,0,0,0,0,0
+233,W090,East,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+234,W171,South-West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+235,W140,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+236,W134,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+237,W031,West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+238,W119,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+239,W034,Inner West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+240,W056,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+241,W141,North,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+242,W007,West,new,1,2026,0,0,0,0,0,0,unclear,1,1,1,0,0,0,0
+243,W071,South,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+244,W104,North,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+245,W050,West,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+246,W156,South-West,new,1,2025,0,0,0,0,0,0,service,0,0,0,1,D,1,0
+247,W060,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+248,W143,North,original,2,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+249,W070,North,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+250,W090,East,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+251,W153,North,new,1,2019,D,0,1,1,0,0,repair,1,1,1,0,D,1,1
+252,W070,North,new,1,2016,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+253,W129,South-West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+254,W107,South-West,new,1,2023,0,0,0,0,0,0,service,1,0,0,1,0,0,0
+255,W140,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+256,W119,South-West,new,1,2024,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+257,W042,South,original,1,2024,B,0,0,0,1,0,inspection,1,0,0,1,D,1,0
+258,W132,Inner West,new,1,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+259,W122,South,new,1,2016,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+260,W040,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+261,W111,South,original,2,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+262,W095,North,new,1,2024,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+263,W148,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+264,W077,North,new,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+265,W013,North,new,1,2022,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+266,W075,South,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+267,W133,South,new,2,2025,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+268,W077,North,new,1,2023,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+269,W056,South-West,new,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,0,0,0
+270,W040,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+271,W025,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+272,W153,North,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+273,W169,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+274,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,1,0,0,0
+275,W018,West,new,1,2024,A+D,1,1,1,0,0,service,0,0,0,0,A+D,1,1
+276,W052,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+277,W016,North,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+278,W147,South-West,original,1,2022,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+279,W156,South-West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+280,W123,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+281,W045,Inner West,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+282,W065,South,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+283,W141,North,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+284,W120,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+285,W058,South-West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+286,W065,South,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+287,W126,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+288,W155,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+289,W030,East,new,1,2021,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+290,W114,Inner West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,1,0,0,0
+291,W134,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+292,W044,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+293,W152,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+294,W030,East,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+295,W078,West,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+296,W167,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+297,W065,South,new,1,2017,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+298,W015,West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+299,W136,North,original,2,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+300,W132,Inner West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+301,W124,Inner West,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+302,W140,Inner West,original,2,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+303,W098,West,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+304,W079,East,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+305,W119,South-West,new,1,2025,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+306,W141,North,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+307,W086,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+308,W132,Inner West,new,2,2019,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+309,W046,South-West,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+310,W128,Inner West,new,1,2015,0,0,0,0,0,0,unclear,1,1,1,0,0,0,0
+311,W072,North,original,1,2024,B,0,0,0,1,0,service,1,0,0,0,B,0,0
+312,W034,Inner West,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+313,W038,East,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+314,W065,South,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+315,W013,North,new,2,2026,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+316,W145,North,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+317,W164,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+318,W157,West,original,2,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+319,W045,Inner West,new,1,2021,A,1,0,1,0,0,other,0,0,0,0,A,1,1
+320,W086,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+321,W123,South-West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+322,W111,South,original,1,2026,B,0,0,0,1,0,service,0,0,0,1,A,1,0
+323,W114,Inner West,new,1,2017,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+324,W120,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+325,W086,East,original,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+326,W074,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+327,W070,North,new,1,2021,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+328,W108,East,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+329,W122,South,new,1,2016,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+330,W010,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+331,W138,East,original,1,2015,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+332,W138,East,original,1,2024,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+333,W038,East,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+334,W037,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+335,W071,South,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+336,W077,North,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+337,W113,Inner West,new,1,2015,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+338,W107,South-West,new,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+339,W149,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+340,W025,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+341,W071,South,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+342,W164,West,original,1,2025,0,0,0,0,0,0,not coded,1,0,1,0,0,0,0
+343,W067,South,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+344,W051,East,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+345,W055,Inner West,new,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+346,W039,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+347,W023,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+348,W172,West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+349,W122,South,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+350,W133,South,new,1,2017,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+351,W049,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+352,W045,Inner West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+353,W066,South,new,1,2021,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+354,W142,North,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+355,W119,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+356,W151,West,new,2,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+357,W116,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+358,W016,North,original,1,2025,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+359,W030,East,new,1,2020,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+360,W103,East,original,1,2022,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+361,W119,South-West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+362,W159,South,new,1,2021,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+363,W172,West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+364,W127,South,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+365,W159,South,new,1,2018,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+366,W033,West,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,1,0,0,0
+367,W096,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+368,W154,East,new,1,2017,A+D,1,1,1,0,0,unclear,0,0,0,0,A+D,1,1
+369,W128,Inner West,new,1,2015,0,0,0,0,0,0,unclear,1,1,1,0,0,0,0
+370,W072,North,original,1,2024,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+371,W027,Inner West,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+372,W075,South,new,1,2020,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+373,W016,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+374,W135,Inner West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+375,W079,East,original,2,2017,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+376,W145,North,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+377,W025,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,B,0,0
+378,W130,West,new,1,2021,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+379,W034,Inner West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+380,W005,South-West,new,1,2020,A+D,1,1,1,0,0,unclear,0,0,0,0,A+D,1,1
+381,W147,South-West,original,1,2024,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+382,W075,South,new,1,2018,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+383,W086,East,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+384,W027,Inner West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,1,0,0,0
+385,W083,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+386,W028,North,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+387,W135,Inner West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+388,W059,South,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+389,W003,Inner West,new,1,2023,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+390,W042,South,original,1,2021,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+391,W046,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+392,W147,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+393,W049,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+394,W156,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+395,W104,North,new,1,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+396,W160,Inner West,new,1,2025,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+397,W067,South,original,1,2025,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+398,W145,North,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+399,W125,South,new,2,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+400,W065,South,new,2,2017,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+401,W056,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+402,W063,East,original,1,2026,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+403,W044,South-West,original,1,2025,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+404,W061,Inner West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+405,W141,North,new,1,2025,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+406,W035,South-West,original,1,2022,B,0,0,0,1,0,unclear,1,0,0,1,0,0,0
+407,W040,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+408,W148,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+409,W008,North,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+410,W034,Inner West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+411,W133,South,new,1,2026,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+412,W145,North,new,1,2022,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+413,W123,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+414,W098,West,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+415,W125,South,new,1,2023,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+416,W034,Inner West,new,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+417,W074,North,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+418,W127,South,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+419,W160,Inner West,new,1,2026,0,0,0,0,0,0,service,1,1,1,0,0,0,0
+420,W036,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+421,W089,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+422,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,A,1,0
+423,W169,South-West,original,2,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+424,W061,Inner West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+425,W160,Inner West,new,2,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+426,W129,South-West,new,1,2019,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+427,W094,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+428,W120,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+429,W172,West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+430,W083,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+431,W010,North,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+432,W043,Inner West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+433,W156,South-West,new,1,2024,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+434,W111,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+435,W142,North,new,1,2026,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+436,W030,East,new,2,2025,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+437,W094,South-West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+438,W018,West,new,1,2017,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+439,W047,East,new,2,2025,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+440,W060,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+441,W111,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+442,W019,West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+443,W131,East,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+444,W138,East,original,1,2013,0,0,0,0,0,0,not coded,0,0,0,1,0,0,0
+445,W147,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+446,W173,South-West,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+447,W069,West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+448,W072,North,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+449,W145,North,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+450,W116,Inner West,original,1,2025,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+451,W102,South-West,new,1,2019,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+452,W103,East,original,1,2020,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+453,W136,North,original,2,2024,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+454,W164,West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+455,W066,South,new,1,2021,0,0,0,0,0,0,inspection,1,0,0,1,0,0,0
+456,W022,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+457,W137,South,new,1,2025,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+458,W113,Inner West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+459,W153,North,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+460,W098,West,new,1,2014,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+461,W028,North,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+462,W066,South,new,1,2022,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+463,W138,East,original,1,2019,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+464,W040,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+465,W093,South-West,original,2,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+466,W006,Inner West,new,1,2020,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+467,W107,South-West,new,1,2023,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+468,W168,South-West,original,1,2025,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+469,W161,South,original,1,2025,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+470,W034,Inner West,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+471,W057,South-West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+472,W037,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+473,W079,East,original,1,2016,D,0,1,1,0,0,unclear,1,0,0,0,D,1,1
+474,W037,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+475,W027,Inner West,new,1,2020,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+476,W029,South,original,1,2025,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+477,W141,North,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+478,W164,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+479,W097,East,new,1,2019,B+D,0,1,1,1,0,repair,1,0,0,0,B+D,1,1
+480,W097,East,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+481,W101,East,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+482,W144,South-West,original,1,2024,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+483,W129,South-West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+484,W172,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+485,W173,South-West,new,1,2026,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+486,W002,Inner West,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+487,W124,Inner West,new,1,2021,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+488,W095,North,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+489,W079,East,original,1,2016,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+490,W037,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+491,W094,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+492,W051,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+493,W122,South,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+494,W091,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+495,W123,South-West,original,1,2023,B+D,0,1,1,1,0,inspection,1,0,0,0,B+D,1,1
+496,W070,North,new,1,2021,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+497,W154,East,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+498,W090,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+499,W111,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+500,W129,South-West,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+501,W007,West,new,1,2020,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+502,W094,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+503,W092,North,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+504,W047,East,new,1,2022,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+505,W143,North,original,1,2022,B,0,0,0,1,0,repair,0,0,0,0,0,0,0
+506,W140,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+507,W129,South-West,new,2,2025,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+508,W098,West,new,1,2014,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+509,W105,East,new,2,2024,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+510,W038,East,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+511,W025,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+512,W107,South-West,new,1,2025,A,1,0,1,0,0,unclear,1,0,0,0,A,1,1
+513,W132,Inner West,new,1,2019,D,0,1,1,0,0,service,1,0,0,0,A+D,1,1
+514,W097,East,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+515,W006,Inner West,new,1,2020,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+516,W013,North,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+517,W049,Inner West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+518,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+519,W134,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+520,W162,West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+521,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+522,W086,East,original,1,2025,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+523,W145,North,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+524,W075,South,new,1,2024,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+525,W023,East,original,1,2024,B,0,0,0,1,0,inspection,1,0,0,0,B,0,0
+526,W007,West,new,2,2013,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+527,W029,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+528,W066,South,new,1,2024,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+529,W123,South-West,original,1,2016,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+530,W149,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+531,W160,Inner West,new,1,2024,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+532,W123,South-West,original,1,2017,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+533,W098,West,new,1,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+534,W119,South-West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+535,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+536,W014,South-West,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+537,W128,Inner West,new,2,2012,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+538,W041,South,original,2,2024,D,0,1,1,0,0,repair,0,0,0,1,D,1,1
+539,W143,North,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+540,W153,North,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+541,W069,West,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,1,D,1,0
+542,W007,West,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+543,W089,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+544,W122,South,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+545,W065,South,new,2,2017,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+546,W090,East,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+547,W013,North,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+548,W111,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+549,W097,East,new,1,2025,0,0,0,0,0,0,repair,1,0,0,1,0,0,0
+550,W141,North,new,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+551,W035,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+552,W054,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+553,W133,South,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+554,W049,Inner West,original,2,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+555,W061,Inner West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+556,W141,North,new,1,2021,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+557,W046,South-West,new,1,2018,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+558,W055,Inner West,new,1,2024,A,1,0,1,0,0,repair,1,0,0,0,B,0,0
+559,W016,North,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+560,W006,Inner West,new,1,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+561,W138,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+562,W095,North,new,1,2022,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+563,W170,South,new,1,2024,B+D,0,1,1,1,0,repair,1,0,0,0,B+D,1,1
+564,W086,East,original,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+565,W149,North,original,1,2024,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+566,W113,Inner West,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+567,W023,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+568,W051,East,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+569,W049,Inner West,original,1,2025,B,0,0,0,1,0,repair,1,0,0,1,B,0,0
+570,W141,North,new,1,2025,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+571,W108,East,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+572,W141,North,new,1,2025,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+573,W086,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+574,W045,Inner West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,1,0,0,0
+575,W164,West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+576,W064,South-West,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+577,W154,East,new,1,2019,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+578,W103,East,original,1,2025,A+D,1,1,1,0,0,inspection,0,0,0,0,A+D,1,1
+579,W143,North,original,1,2023,A,1,0,1,0,0,unclear,0,0,0,0,0,0,0
+580,W098,West,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+581,W161,South,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+582,W123,South-West,original,1,2021,B,0,0,0,1,0,repair,1,0,0,1,0,0,0
+583,W015,West,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+584,W138,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+585,W121,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+586,W046,South-West,new,2,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+587,W025,Inner West,original,1,2026,A,1,0,1,0,0,unclear,1,0,0,0,A,1,1
+588,W151,West,new,1,2012,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+589,W150,West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+590,W148,Inner West,original,1,2026,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+591,W170,South,new,1,2022,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+592,W093,South-West,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+593,W042,South,original,1,2023,D,0,1,1,0,0,inspection,1,0,0,1,D,1,1
+594,W084,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+595,W070,North,new,1,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+596,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+597,W025,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+598,W065,South,new,1,2015,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+599,W123,South-West,original,1,2016,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+600,W096,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+601,W122,South,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+602,W088,Inner West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+603,W148,Inner West,original,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+604,W152,East,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+605,W095,North,new,1,2019,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+606,W069,West,original,1,2022,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+607,W027,Inner West,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+608,W047,East,new,1,2021,D,0,1,1,0,0,inspection,1,0,0,0,B+D,1,1
+609,W151,West,new,1,2015,B+D,0,1,1,1,0,inspection,0,0,0,0,B+D,1,1
+610,W012,Inner West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+611,W172,West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+612,W148,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+613,W077,North,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+614,W132,Inner West,new,2,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+615,W097,East,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+616,W137,South,new,1,2026,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+617,W104,North,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+618,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+619,W124,Inner West,new,1,2019,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+620,W073,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+621,W164,West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+622,W114,Inner West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+623,W025,Inner West,original,1,2025,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+624,W031,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+625,W044,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+626,W074,North,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+627,W131,East,new,1,2026,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+628,W134,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+629,W010,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+630,W086,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+631,W070,North,new,2,2019,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+632,W078,West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+633,W118,West,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+634,W169,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+635,W128,Inner West,new,1,2018,D,0,1,1,0,0,repair,0,0,0,0,0,0,0
+636,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+637,W044,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+638,W148,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+639,W145,North,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+640,W175,North,original,1,2014,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+641,W050,West,original,1,2025,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+642,W056,South-West,new,1,2023,0,0,0,0,0,0,service,0,0,0,1,0,0,0
+643,W153,North,new,1,2019,0,0,0,0,0,0,unclear,1,1,1,0,0,0,0
+644,W038,East,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+645,W086,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,A,1,0
+646,W171,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+647,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+648,W028,North,new,1,2020,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+649,W064,South-West,new,1,2026,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+650,W028,North,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+651,W079,East,original,1,2016,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+652,W123,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+653,W138,East,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+654,W140,Inner West,original,1,2017,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+655,W006,Inner West,new,1,2019,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+656,W126,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+657,W102,South-West,new,1,2018,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+658,W168,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+659,W004,South,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+660,W175,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+661,W093,South-West,original,1,2015,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+662,W087,South,original,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+663,W097,East,new,1,2026,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+664,W153,North,new,1,2022,0,0,0,0,0,0,unclear,1,1,1,0,0,0,0
+665,W122,South,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+666,W119,South-West,new,1,2026,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+667,W118,West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+668,W086,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+669,W125,South,new,1,2023,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+670,W144,South-West,original,1,2022,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+671,W106,South,new,1,2018,0,0,0,0,0,0,service,0,0,0,1,A,1,0
+672,W033,West,new,1,2025,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+673,W020,East,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+674,W032,South,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+675,W023,East,original,1,2025,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+676,W087,South,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+677,W113,Inner West,new,1,2023,0,0,0,0,0,0,unclear,1,1,1,0,0,0,0
+678,W155,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+679,W133,South,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+680,W009,East,original,2,2022,A,1,0,1,0,0,repair,1,1,1,0,A+D,1,1
+681,W003,Inner West,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+682,W144,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+683,W141,North,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+684,W029,South,original,1,2023,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+685,W002,Inner West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,1,D,1,0
+686,W054,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+687,W125,South,new,1,2024,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+688,W081,North,original,2,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+689,W041,South,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+690,W095,North,new,1,2025,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+691,W044,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+692,W056,South-West,new,1,2026,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+693,W151,West,new,1,2015,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+694,W016,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+695,W090,East,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+696,W026,South,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+697,W041,South,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+698,W018,West,new,1,2024,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+699,W116,Inner West,original,2,2017,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+700,W030,East,new,1,2020,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+701,W020,East,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+702,W103,East,original,1,2025,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+703,W077,North,new,1,2026,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+704,W074,North,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+705,W167,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+706,W052,West,original,2,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+707,W059,South,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+708,W074,North,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+709,W153,North,new,1,2021,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+710,W020,East,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+711,W009,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,1,0,0,0
+712,W010,North,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+713,W128,Inner West,new,1,2021,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+714,W096,West,original,1,2018,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+715,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+716,W138,East,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+717,W058,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+718,W123,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+719,W090,East,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+720,W023,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+721,W095,North,new,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+722,W064,South-West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,1,A,1,0
+723,W145,North,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+724,W099,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+725,W149,North,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+726,W074,North,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+727,W164,West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+728,W121,South,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+729,W161,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+730,W043,Inner West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+731,W156,South-West,new,2,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+732,W037,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,D,1,0
+733,W045,Inner West,new,1,2019,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+734,W140,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+735,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,A,1,0
+736,W105,East,new,1,2024,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+737,W072,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+738,W019,West,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+739,W076,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+740,W016,North,original,2,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+741,W138,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,1,D,1,0
+742,W045,Inner West,new,1,2020,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+743,W150,West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+744,W129,South-West,new,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+745,W026,South,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,1,0,0,0
+746,W017,West,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+747,W172,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+748,W158,West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,D,1,0
+749,W075,South,new,1,2024,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+750,W067,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+751,W035,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+752,W172,West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+753,W075,South,new,1,2023,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+754,W089,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+755,W175,North,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+756,W039,North,original,2,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+757,W146,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,1,0,0,0,0
+758,W010,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,A,1,0
+759,W018,West,new,1,2022,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+760,W029,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+761,W013,North,new,1,2024,A+D,1,1,1,0,0,repair,0,0,0,0,A+D,1,1
+762,W140,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+763,W122,South,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+764,W154,East,new,1,2017,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+765,W040,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+766,W155,South,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+767,W080,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+768,W005,South-West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+769,W110,North,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+770,W103,East,original,1,2023,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+771,W003,Inner West,new,1,2022,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+772,W047,East,new,2,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+773,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+774,W002,Inner West,new,2,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+775,W099,South-West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+776,W022,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+777,W132,Inner West,new,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+778,W079,East,original,1,2016,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+779,W014,South-West,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+780,W034,Inner West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+781,W029,South,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+782,W088,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+783,W086,East,original,1,2025,B,0,0,0,1,0,repair,0,0,0,0,B+D,1,0
+784,W079,East,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+785,W025,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+786,W147,South-West,original,1,2022,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+787,W148,Inner West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+788,W013,North,new,1,2025,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+789,W145,North,new,2,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+790,W074,North,original,2,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+791,W027,Inner West,new,1,2023,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+792,W059,South,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+793,W111,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+794,W143,North,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+795,W105,East,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+796,W097,East,new,1,2020,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+797,W147,South-West,original,1,2025,A+D,1,1,1,0,0,service,0,0,1,0,A+D,1,1
+798,W005,South-West,new,1,2020,A+D,1,1,1,0,0,unclear,0,0,0,0,A,1,1
+799,W147,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+800,W146,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+801,W003,Inner West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+802,W009,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+803,W033,West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+804,W035,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+805,W116,Inner West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+806,W144,South-West,original,1,2024,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+807,W142,North,new,2,2017,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+808,W077,North,new,1,2024,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+809,W012,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+810,W010,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+811,W113,Inner West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+812,W039,North,original,1,2022,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+813,W090,East,original,1,2016,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+814,W068,West,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+815,W070,North,new,2,2020,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+816,W079,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+817,W096,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+818,W131,East,new,1,2021,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+819,W040,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+820,W052,West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+821,W147,South-West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+822,W149,North,original,1,2025,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+823,W086,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+824,W061,Inner West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+825,W111,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+826,W005,South-West,new,1,2026,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+827,W032,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+828,W154,East,new,1,2023,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+829,W107,South-West,new,1,2024,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+830,W151,West,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+831,W053,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+832,W127,South,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+833,W067,South,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+834,W090,East,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+835,W012,Inner West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+836,W150,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+837,W142,North,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+838,W122,South,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+839,W080,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+840,W142,North,new,1,2016,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+841,W097,East,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+842,W053,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+843,W118,West,new,2,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+844,W038,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+845,W123,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+846,W010,North,original,2,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+847,W158,West,new,1,2021,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+848,W118,West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+849,W045,Inner West,new,1,2020,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+850,W070,North,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+851,W084,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+852,W147,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,1,0,0,0,0
+853,W040,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+854,W035,South-West,original,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+855,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+856,W010,North,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+857,W138,East,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+858,W068,West,new,1,2020,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+859,W149,North,original,1,2025,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+860,W013,North,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+861,W103,East,original,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+862,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,A,1,0
+863,W014,South-West,new,1,2025,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+864,W097,East,new,1,2026,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+865,W103,East,original,1,2022,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+866,W070,North,new,1,2021,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+867,W072,North,original,1,2025,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+868,W151,West,new,1,2015,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+869,W050,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+870,W061,Inner West,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+871,W012,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+872,W014,South-West,new,1,2025,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+873,W103,East,original,1,2022,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+874,W138,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+875,W081,North,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+876,W098,West,new,1,2019,A,1,0,1,0,0,repair,1,0,0,0,A+D,1,1
+877,W025,Inner West,original,1,2025,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+878,W160,Inner West,new,1,2024,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+879,W095,North,new,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,0,0,0
+880,W021,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+881,W133,South,new,1,2018,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+882,W123,South-West,original,1,2020,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+883,W002,Inner West,new,1,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+884,W079,East,original,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+885,W003,Inner West,new,1,2017,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+886,W086,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+887,W119,South-West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+888,W066,South,new,1,2021,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+889,W025,Inner West,original,1,2026,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+890,W034,Inner West,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+891,W145,North,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+892,W171,South-West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+893,W125,South,new,2,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+894,W079,East,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+895,W124,Inner West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+896,W116,Inner West,original,1,2024,B,0,0,0,1,0,service,0,0,0,1,A,1,0
+897,W051,East,original,2,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+898,W111,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+899,W100,North,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+900,W058,South-West,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+901,W089,Inner West,original,2,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+902,W134,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+903,W093,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+904,W043,Inner West,new,1,2025,B,0,0,0,1,0,unclear,0,0,0,0,B,0,0
+905,W133,South,new,1,2019,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+906,W164,West,original,1,2016,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+907,W138,East,original,2,2013,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+908,W063,East,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+909,W047,East,new,1,2024,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+910,W099,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+911,W169,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+912,W128,Inner West,new,1,2026,A,1,0,1,0,0,repair,1,0,0,0,B,0,0
+913,W122,South,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+914,W158,West,new,1,2024,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+915,W086,East,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+916,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+917,W013,North,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+918,W160,Inner West,new,1,2024,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+919,W069,West,original,1,2023,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+920,W054,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+921,W136,North,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+922,W157,West,original,1,2017,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+923,W147,South-West,original,1,2025,D,0,1,1,0,0,repair,0,0,1,0,A+D,1,1
+924,W108,East,new,1,2024,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+925,W069,West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+926,W092,North,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+927,W162,West,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+928,W038,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,1,0,0,0
+929,W056,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+930,W027,Inner West,new,1,2026,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+931,W118,West,new,1,2026,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+932,W070,North,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+933,W130,West,new,1,2026,0,0,0,0,0,0,unclear,1,1,1,1,0,0,0
+934,W040,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+935,W127,South,original,1,2024,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+936,W148,Inner West,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+937,W089,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+938,W014,South-West,new,1,2025,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+939,W011,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+940,W043,Inner West,new,2,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+941,W025,Inner West,original,1,2026,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+942,W005,South-West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+943,W024,North,new,1,2024,A+D,1,1,1,0,0,service,0,0,0,0,A+D,1,1
+944,W075,South,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+945,W148,Inner West,original,1,2016,0,0,0,0,0,0,not coded,1,0,0,0,D,1,0
+946,W035,South-West,original,1,2024,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+947,W104,North,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+948,W040,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+949,W164,West,original,1,2026,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+950,W061,Inner West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+951,W159,South,new,1,2018,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+952,W122,South,new,1,2019,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+953,W084,West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+954,W023,East,original,2,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+955,W012,Inner West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+956,W026,South,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+957,W149,North,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+958,W010,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+959,W071,South,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+960,W148,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+961,W156,South-West,new,1,2024,B,0,0,0,1,0,service,0,0,0,0,B,0,0
+962,W118,West,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+963,W116,Inner West,original,1,2017,B,0,0,0,1,0,service,0,0,0,1,0,0,0
+964,W113,Inner West,new,1,2024,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+965,W119,South-West,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+966,W139,North,new,1,2023,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+967,W066,South,new,2,2019,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+968,W074,North,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+969,W136,North,original,1,2024,B,0,0,0,1,0,unclear,1,0,0,0,B,0,0
+970,W172,West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+971,W066,South,new,1,2022,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+972,W069,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+973,W088,Inner West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+974,W112,East,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+975,W164,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+976,W163,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+977,W066,South,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+978,W057,South-West,new,1,2023,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+979,W132,Inner West,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+980,W051,East,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+981,W025,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+982,W091,North,original,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+983,W091,North,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+984,W125,South,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+985,W033,West,new,1,2021,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+986,W163,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+987,W097,East,new,1,2024,A+D,1,1,1,0,0,service,1,0,0,0,A+D,1,1
+988,W164,West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+989,W143,North,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+990,W035,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+991,W063,East,original,2,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+992,W048,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+993,W069,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,1,1,0,0,0
+994,W007,West,new,2,2013,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+995,W100,North,new,1,2026,B,0,0,0,1,0,unclear,1,0,0,0,B,0,0
+996,W127,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+997,W093,South-West,original,2,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+998,W119,South-West,new,1,2025,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+999,W041,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1000,W148,Inner West,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1001,W069,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1002,W164,West,original,1,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1003,W087,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1004,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1005,W107,South-West,new,1,2018,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+1006,W074,North,original,2,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1007,W156,South-West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1008,W069,West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1009,W066,South,new,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1010,W079,East,original,1,2017,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1011,W086,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1012,W086,East,original,1,2026,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+1013,W092,North,new,1,2018,0,0,0,0,0,0,service,0,0,0,0,B,0,0
+1014,W111,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1015,W162,West,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1016,W081,North,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1017,W019,West,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1018,W148,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1019,W172,West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,1,0,0,0
+1020,W096,West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1021,W059,South,new,1,2023,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1022,W077,North,new,1,2026,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+1023,W086,East,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,D,1,0
+1024,W142,North,new,1,2019,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1025,W044,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1026,W033,West,new,1,2023,A+D,1,1,1,0,0,repair,1,0,0,0,A+D,1,1
+1027,W108,East,new,1,2026,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+1028,W068,West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1029,W033,West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1030,W122,South,new,1,2017,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1031,W123,South-West,original,1,2021,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1032,W045,Inner West,new,1,2017,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1033,W160,Inner West,new,1,2025,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1034,W117,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1035,W123,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1036,W154,East,new,1,2017,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1037,W145,North,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1038,W104,North,new,1,2019,A+D,1,1,1,0,0,service,0,0,0,0,A+D,1,1
+1039,W056,South-West,new,1,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1040,W080,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1041,W069,West,original,1,2017,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1042,W111,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1043,W122,South,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1044,W056,South-West,new,1,2020,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1045,W113,Inner West,new,1,2016,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+1046,W116,Inner West,original,2,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1047,W003,Inner West,new,1,2025,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+1048,W168,South-West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1049,W016,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1050,W025,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1051,W097,East,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1052,W019,West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1053,W127,South,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1054,W087,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1055,W130,West,new,1,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1056,W053,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1057,W169,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1058,W054,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1059,W043,Inner West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1060,W006,Inner West,new,1,2019,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1061,W069,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1062,W146,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1063,W123,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1064,W054,West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1065,W013,North,new,1,2025,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1066,W132,Inner West,new,1,2022,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+1067,W112,East,original,1,2016,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1068,W100,North,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1069,W113,Inner West,new,1,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1070,W174,West,new,1,2016,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1071,W163,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1072,W036,South,original,1,2026,0,0,0,0,0,0,not coded,1,0,1,0,0,0,0
+1073,W056,South-West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1074,W027,Inner West,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1075,W081,North,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1076,W061,Inner West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1077,W069,West,original,1,2023,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1078,W071,South,new,1,2025,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1079,W148,Inner West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1080,W085,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1081,W127,South,original,1,2026,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1082,W110,North,new,1,2023,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1083,W040,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1084,W052,West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1085,W121,South,original,1,2022,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1086,W074,North,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1087,W009,East,original,1,2013,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1088,W108,East,new,1,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1089,W009,East,original,2,2013,B,0,0,0,1,0,service,1,0,0,0,0,0,0
+1090,W024,North,new,1,2025,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1091,W162,West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1092,W066,South,new,2,2020,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1093,W103,East,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1094,W044,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1095,W082,East,new,2,2021,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1096,W135,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1097,W061,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1098,W138,East,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1099,W090,East,original,2,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1100,W171,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1101,W043,Inner West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1102,W093,South-West,original,2,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1103,W156,South-West,new,1,2024,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1104,W066,South,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1105,W175,North,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1106,W037,Inner West,original,1,2022,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+1107,W024,North,new,1,2020,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1108,W126,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1109,W093,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1110,W163,Inner West,original,2,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1111,W120,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1112,W146,East,original,2,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1113,W171,South-West,original,1,2020,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1114,W111,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1115,W123,South-West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1116,W030,East,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1117,W092,North,new,1,2025,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1118,W098,West,new,1,2023,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+1119,W039,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1120,W090,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1121,W038,East,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1122,W009,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1123,W117,West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1124,W158,West,new,1,2024,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1125,W026,South,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1126,W160,Inner West,new,1,2024,0,0,0,0,0,0,unclear,1,0,0,1,0,0,0
+1127,W092,North,new,1,2024,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1128,W158,West,new,1,2026,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1129,W063,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1130,W133,South,new,1,2017,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1131,W020,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1132,W115,South-West,new,1,2022,D,0,1,1,0,0,inspection,1,0,0,1,D,1,1
+1133,W086,East,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1134,W035,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1135,W086,East,original,1,2021,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1136,W037,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1137,W022,East,original,2,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1138,W079,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,1,0,0,0
+1139,W036,South,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1140,W089,Inner West,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1141,W075,South,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1142,W114,Inner West,new,1,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1143,W157,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1144,W136,North,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1145,W164,West,original,1,2024,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1146,W164,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1147,W143,North,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1148,W034,Inner West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,1,A,1,0
+1149,W106,South,new,1,2023,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1150,W074,North,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1151,W030,East,new,2,2019,A+D,1,1,1,0,0,service,0,0,0,0,D,1,1
+1152,W081,North,original,2,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1153,W103,East,original,1,2022,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+1154,W034,Inner West,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1155,W061,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1156,W151,West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,1,0,0,0
+1157,W086,East,original,1,2024,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1158,W074,North,original,2,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1159,W041,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1160,W066,South,new,1,2023,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1161,W145,North,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1162,W072,North,original,2,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1163,W154,East,new,1,2016,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1164,W070,North,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1165,W079,East,original,1,2017,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1166,W140,Inner West,original,2,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1167,W003,Inner West,new,2,2013,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1168,W096,West,original,2,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1169,W053,Inner West,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1170,W040,Inner West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1171,W055,Inner West,new,1,2019,A,1,0,1,0,0,unclear,1,0,0,0,A,1,1
+1172,W021,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1173,W164,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1174,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1175,W112,East,original,2,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1176,W041,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1177,W173,South-West,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1178,W093,South-West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1179,W052,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+1180,W120,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1181,W168,South-West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1182,W140,Inner West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1183,W086,East,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1184,W096,West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1185,W051,East,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1186,W019,West,new,1,2023,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1187,W076,South-West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1188,W014,South-West,new,2,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1189,W127,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1190,W039,North,original,1,2022,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1191,W162,West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1192,W088,Inner West,original,1,2019,B+D,0,1,1,1,0,repair,1,0,0,0,B+D,1,1
+1193,W150,West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1194,W135,Inner West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1195,W086,East,original,1,2025,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1196,W169,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1197,W043,Inner West,new,1,2026,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1198,W098,West,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1199,W085,Inner West,original,1,2024,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1200,W052,West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1201,W120,North,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1202,W125,South,new,1,2022,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1203,W121,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1204,W062,South,new,1,2019,D,0,1,1,0,0,repair,1,1,1,0,D,1,1
+1205,W037,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1206,W123,South-West,original,1,2018,D,0,1,1,0,0,unclear,1,0,0,0,D,1,1
+1207,W038,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1208,W161,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1209,W022,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1210,W025,Inner West,original,1,2025,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+1211,W083,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1212,W097,East,new,2,2013,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1213,W090,East,original,1,2020,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1214,W166,East,new,1,2024,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1215,W172,West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1216,W071,South,new,1,2020,0,0,0,0,0,0,repair,1,0,0,1,B,0,0
+1217,W058,South-West,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1218,W012,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+1219,W081,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1220,W074,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1221,W096,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1222,W007,West,new,1,2024,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1223,W138,East,original,1,2024,A,1,0,1,0,0,inspection,1,0,0,0,A,1,1
+1224,W153,North,new,2,2023,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1225,W065,South,new,1,2016,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1226,W070,North,new,1,2022,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1227,W045,Inner West,new,1,2020,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1228,W023,East,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1229,W122,South,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1230,W132,Inner West,new,2,2021,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1231,W065,South,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1232,W148,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1233,W024,North,new,2,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1234,W074,North,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1235,W107,South-West,new,1,2025,A,1,0,1,0,0,unclear,0,0,0,0,0,0,0
+1236,W090,East,original,1,2015,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1237,W087,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1238,W170,South,new,1,2022,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1239,W127,South,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1240,W097,East,new,1,2019,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1241,W102,South-West,new,1,2020,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1242,W084,West,original,1,2025,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1243,W139,North,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1244,W027,Inner West,new,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1245,W034,Inner West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1246,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1247,W034,Inner West,new,1,2021,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1248,W091,North,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1249,W156,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1250,W120,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1251,W074,North,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1252,W074,North,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1253,W066,South,new,1,2022,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1254,W053,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1255,W115,South-West,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1256,W167,South-West,new,1,2026,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1257,W156,South-West,new,1,2024,0,0,0,0,0,0,service,1,0,0,1,0,0,0
+1258,W161,South,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1259,W133,South,new,1,2018,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1260,W129,South-West,new,1,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1261,W162,West,new,1,2019,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1262,W021,North,original,1,2025,B,0,0,0,1,0,service,0,0,0,0,B,0,0
+1263,W122,South,new,1,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1264,W045,Inner West,new,1,2023,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+1265,W148,Inner West,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1266,W105,East,new,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1267,W148,Inner West,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,1,D,1,0
+1268,W006,Inner West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1269,W131,East,new,1,2021,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1270,W132,Inner West,new,1,2018,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1271,W044,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1272,W044,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1273,W103,East,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1274,W158,West,new,1,2017,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1275,W092,North,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1276,W107,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1277,W013,North,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1278,W104,North,new,1,2024,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+1279,W112,East,original,1,2015,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1280,W077,North,new,2,2026,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+1281,W086,East,original,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1282,W174,West,new,1,2016,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1283,W030,East,new,1,2018,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1284,W031,West,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1285,W164,West,original,1,2021,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1286,W029,South,original,2,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1287,W099,South-West,original,1,2025,A+D,1,1,1,0,0,repair,1,0,0,0,A+D,1,1
+1288,W174,West,new,1,2021,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1289,W149,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1290,W172,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1291,W075,South,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1292,W107,South-West,new,1,2026,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1293,W164,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1294,W105,East,new,1,2020,B+D,0,1,1,1,0,repair,0,0,0,0,B+D,1,1
+1295,W124,Inner West,new,2,2020,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1296,W087,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1297,W077,North,new,2,2026,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1298,W071,South,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1299,W089,Inner West,original,1,2019,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+1300,W127,South,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1301,W017,West,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1302,W111,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1303,W159,South,new,1,2019,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1304,W143,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1305,W041,South,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1306,W123,South-West,original,1,2021,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1307,W161,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1308,W060,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1309,W033,West,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1310,W084,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+1311,W069,West,original,1,2018,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1312,W035,South-West,original,1,2023,D,0,1,1,0,0,service,1,1,1,0,D,1,1
+1313,W104,North,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1314,W027,Inner West,new,2,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1315,W044,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1316,W016,North,original,1,2024,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1317,W079,East,original,1,2016,D,0,1,1,0,0,unclear,1,0,0,0,D,1,1
+1318,W141,North,new,1,2017,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1319,W162,West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1320,W127,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1321,W029,South,original,1,2025,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1322,W106,South,new,1,2023,A,1,0,1,0,0,inspection,0,0,0,0,A+D,1,1
+1323,W148,Inner West,original,1,2019,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1324,W070,North,new,2,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1325,W119,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1326,W041,South,original,2,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1327,W030,East,new,1,2020,A,1,0,1,0,0,service,1,0,0,0,B,0,0
+1328,W126,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1329,W012,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1330,W104,North,new,1,2019,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+1331,W107,South-West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1332,W035,South-West,original,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1333,W024,North,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1334,W107,South-West,new,1,2021,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1335,W038,East,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1336,W114,Inner West,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,1,0,0,0
+1337,W097,East,new,1,2018,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1338,W116,Inner West,original,1,2019,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+1339,W138,East,original,1,2024,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1340,W023,East,original,1,2024,A+D,1,1,1,0,0,unclear,1,1,1,0,A+D,1,1
+1341,W068,West,new,1,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1342,W090,East,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1343,W127,South,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1344,W015,West,new,1,2023,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1345,W072,North,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1346,W078,West,new,1,2025,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1347,W016,North,original,1,2013,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1348,W138,East,original,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1349,W108,East,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1350,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1351,W094,South-West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,1,D,1,0
+1352,W127,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1353,W050,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1354,W064,South-West,new,1,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1355,W172,West,original,1,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1356,W107,South-West,new,1,2025,A+D,1,1,1,0,0,inspection,0,0,0,0,A,1,1
+1357,W162,West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1358,W130,West,new,1,2023,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+1359,W030,East,new,1,2017,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1360,W167,South-West,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1361,W166,East,new,1,2024,0,0,0,0,0,0,inspection,1,1,1,0,0,0,0
+1362,W051,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1363,W085,Inner West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1364,W041,South,original,1,2022,B,0,0,0,1,0,repair,0,0,0,0,A,1,0
+1365,W105,East,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1366,W126,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1367,W150,West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1368,W148,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1369,W097,East,new,2,2015,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+1370,W119,South-West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1371,W073,South-West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1372,W106,South,new,1,2022,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+1373,W161,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1374,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1375,W074,North,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1376,W122,South,new,1,2025,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1377,W083,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1378,W152,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1379,W040,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1380,W111,South,original,1,2026,B,0,0,0,1,0,service,1,0,0,0,B,0,0
+1381,W095,North,new,1,2023,A,1,0,1,0,0,unclear,1,1,1,0,A,1,1
+1382,W038,East,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1383,W147,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1384,W041,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1385,W092,North,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1386,W056,South-West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1387,W129,South-West,new,2,2018,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+1388,W076,South-West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1389,W053,Inner West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1390,W159,South,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1391,W109,South,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1392,W162,West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1393,W034,Inner West,new,1,2023,A,1,0,1,0,0,repair,0,0,0,0,D,1,1
+1394,W128,Inner West,new,1,2015,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1395,W081,North,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1396,W129,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1397,W119,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1398,W168,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1399,W098,West,new,1,2023,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1400,W128,Inner West,new,1,2025,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1401,W015,West,new,1,2025,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1402,W079,East,original,1,2022,D,0,1,1,0,0,inspection,0,0,0,0,0,0,0
+1403,W066,South,new,1,2025,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1404,W156,South-West,new,2,2019,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1405,W107,South-West,new,1,2018,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1406,W040,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1407,W022,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1408,W164,West,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1409,W002,Inner West,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1410,W041,South,original,2,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1411,W134,West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1412,W138,East,original,1,2018,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1413,W025,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1414,W065,South,new,1,2019,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1415,W025,Inner West,original,1,2026,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1416,W124,Inner West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1417,W013,North,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1418,W097,East,new,1,2018,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+1419,W070,North,new,1,2023,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1420,W083,South-West,original,1,2025,B,0,0,0,1,0,inspection,1,0,0,0,B,0,0
+1421,W172,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1422,W066,South,new,1,2019,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1423,W125,South,new,2,2026,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1424,W137,South,new,1,2024,D,0,1,1,0,0,service,1,0,0,0,D,1,1
+1425,W072,North,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1426,W164,West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+1427,W038,East,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1428,W104,North,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1429,W161,South,original,1,2024,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1430,W040,Inner West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1431,W130,West,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1432,W123,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1433,W087,South,original,1,2016,A+D,1,1,1,0,0,repair,1,0,0,0,A,1,1
+1434,W036,South,original,1,2023,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1435,W095,North,new,1,2024,A+D,1,1,1,0,0,inspection,0,0,0,0,A+D,1,1
+1436,W062,South,new,1,2023,0,0,0,0,0,0,other,1,1,1,0,0,0,0
+1437,W041,South,original,1,2022,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+1438,W154,East,new,1,2021,A,1,0,1,0,0,inspection,1,0,0,0,A,1,1
+1439,W067,South,original,2,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1440,W030,East,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1441,W166,East,new,1,2023,0,0,0,0,0,0,other,1,1,1,0,0,0,0
+1442,W162,West,new,1,2017,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1443,W171,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1444,W120,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1445,W032,South,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1446,W064,South-West,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1447,W103,East,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1448,W073,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1449,W138,East,original,2,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1450,W121,South,original,1,2022,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1451,W070,North,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1452,W124,Inner West,new,1,2020,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1453,W037,Inner West,original,2,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1454,W148,Inner West,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1455,W136,North,original,1,2015,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1456,W035,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1457,W011,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1458,W123,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1459,W100,North,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1460,W050,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1461,W172,West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1462,W031,West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1463,W152,East,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1464,W097,East,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1465,W014,South-West,new,1,2026,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1466,W139,North,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1467,W071,South,new,1,2017,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1468,W086,East,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1469,W140,Inner West,original,1,2021,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1470,W133,South,new,1,2020,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1471,W045,Inner West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1472,W119,South-West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1473,W144,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1474,W052,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1475,W122,South,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1476,W119,South-West,new,1,2025,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1477,W063,East,original,1,2023,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1478,W123,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1479,W156,South-West,new,1,2026,0,0,0,0,0,0,service,1,0,0,0,0,0,0
+1480,W170,South,new,1,2020,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1481,W127,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1482,W051,East,original,1,2020,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1483,W162,West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1484,W111,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1485,W040,Inner West,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1486,W017,West,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1487,W115,South-West,new,1,2022,0,0,0,0,0,0,other,1,1,1,0,0,0,0
+1488,W143,North,original,2,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1489,W155,South,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1490,W145,North,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1491,W044,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1492,W023,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1493,W061,Inner West,original,1,2026,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1494,W119,South-West,new,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1495,W088,Inner West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1496,W081,North,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1497,W103,East,original,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1498,W122,South,new,1,2024,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1499,W074,North,original,2,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1500,W153,North,new,1,2025,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1501,W040,Inner West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1502,W066,South,new,1,2026,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+1503,W127,South,original,1,2026,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1504,W139,North,new,1,2022,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1505,W020,East,original,2,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1506,W072,North,original,1,2022,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1507,W119,South-West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1508,W108,East,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1509,W042,South,original,1,2025,B,0,0,0,1,0,inspection,0,0,0,0,B,0,0
+1510,W008,North,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1511,W111,South,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1512,W110,North,new,1,2020,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1513,W148,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1514,W148,Inner West,original,1,2015,A,1,0,1,0,0,service,0,0,0,0,A,1,1
+1515,W057,South-West,new,1,2023,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1516,W052,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1517,W118,West,new,1,2022,A+D,1,1,1,0,0,repair,0,0,0,0,A+D,1,1
+1518,W161,South,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1519,W167,South-West,new,1,2023,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1520,W150,West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1521,W153,North,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1522,W161,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1523,W117,West,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1524,W115,South-West,new,1,2022,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1525,W123,South-West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1526,W095,North,new,1,2019,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1527,W030,East,new,1,2021,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1528,W045,Inner West,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1529,W065,South,new,1,2015,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1530,W126,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1531,W040,Inner West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1532,W113,Inner West,new,2,2019,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1533,W034,Inner West,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1534,W164,West,original,1,2018,B,0,0,0,1,0,inspection,0,0,0,0,B,0,0
+1535,W035,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1536,W087,South,original,1,2022,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1537,W168,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1538,W097,East,new,1,2017,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1539,W028,North,new,1,2017,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1540,W035,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1541,W055,Inner West,new,2,2026,0,0,0,0,0,0,inspection,1,0,0,1,0,0,0
+1542,W116,Inner West,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1543,W148,Inner West,original,1,2017,D,0,1,1,0,0,inspection,1,0,0,1,D,1,1
+1544,W136,North,original,1,2016,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1545,W161,South,original,2,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1546,W051,East,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1547,W106,South,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1548,W051,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,B,0,0
+1549,W013,North,new,1,2026,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1550,W124,Inner West,new,1,2020,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1551,W016,North,original,1,2026,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1552,W027,Inner West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1553,W055,Inner West,new,1,2020,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+1554,W124,Inner West,new,1,2020,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1555,W148,Inner West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1556,W123,South-West,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1557,W052,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1558,W026,South,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,1,0,0,0
+1559,W106,South,new,1,2022,0,0,0,0,0,0,inspection,1,0,0,1,0,0,0
+1560,W123,South-West,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1561,W101,East,new,1,2026,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+1562,W103,East,original,1,2022,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1563,W134,West,original,1,2025,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1564,W120,North,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1565,W058,South-West,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1566,W123,South-West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1567,W010,North,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1568,W011,South,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1569,W106,South,new,1,2016,A,1,0,1,0,0,inspection,0,0,0,0,0,0,0
+1570,W140,Inner West,original,1,2019,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1571,W056,South-West,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1572,W127,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1573,W045,Inner West,new,1,2020,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1574,W162,West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1575,W107,South-West,new,1,2026,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1576,W038,East,original,1,2026,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1577,W127,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1578,W012,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1579,W055,Inner West,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1580,W141,North,new,1,2024,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1581,W045,Inner West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1582,W013,North,new,1,2023,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+1583,W006,Inner West,new,2,2018,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+1584,W141,North,new,1,2026,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1585,W106,South,new,1,2017,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1586,W093,South-West,original,1,2022,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1587,W106,South,new,1,2023,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+1588,W172,West,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,B,0,0
+1589,W172,West,original,1,2022,B,0,0,0,1,0,repair,0,0,0,0,B,0,0
+1590,W028,North,new,1,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1591,W069,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1592,W031,West,original,1,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1593,W009,East,original,1,2016,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1594,W129,South-West,new,1,2022,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1595,W075,South,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1596,W086,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,D,1,0
+1597,W156,South-West,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1598,W044,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1599,W024,North,new,1,2020,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1600,W093,South-West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1601,W143,North,original,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1602,W143,North,original,1,2022,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1603,W086,East,original,1,2025,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1604,W174,West,new,1,2020,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1605,W172,West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1606,W015,West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,1,0,0,0
+1607,W030,East,new,1,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1608,W162,West,new,1,2024,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1609,W165,South,new,1,2021,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1610,W119,South-West,new,1,2026,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1611,W040,Inner West,original,1,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1612,W074,North,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1613,W133,South,new,1,2019,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1614,W134,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1615,W006,Inner West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1616,W093,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1617,W043,Inner West,new,1,2026,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1618,W136,North,original,1,2017,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1619,W045,Inner West,new,1,2017,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1620,W087,South,original,2,2018,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1621,W164,West,original,1,2016,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1622,W147,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1623,W150,West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1624,W164,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1625,W096,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1626,W010,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1627,W068,West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1628,W122,South,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1629,W165,South,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1630,W171,South-West,original,1,2019,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1631,W079,East,original,1,2015,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1632,W103,East,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1633,W151,West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1634,W103,East,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1635,W142,North,new,2,2024,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1636,W004,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1637,W016,North,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1638,W169,South-West,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1639,W097,East,new,1,2022,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1640,W062,South,new,1,2018,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1641,W010,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1642,W139,North,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1643,W137,South,new,1,2026,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1644,W075,South,new,1,2021,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1645,W140,Inner West,original,1,2017,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1646,W056,South-West,new,1,2023,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1647,W174,West,new,1,2020,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1648,W066,South,new,1,2019,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+1649,W023,East,original,2,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1650,W071,South,new,1,2022,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1651,W118,West,new,1,2019,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1652,W077,North,new,1,2023,0,0,0,0,0,0,inspection,1,1,1,0,0,0,0
+1653,W099,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1654,W122,South,new,1,2014,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1655,W171,South-West,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1656,W142,North,new,1,2015,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1657,W120,North,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1658,W138,East,original,1,2026,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1659,W163,Inner West,original,1,2026,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1660,W140,Inner West,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1661,W109,South,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,B,0,0
+1662,W025,Inner West,original,1,2026,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1663,W034,Inner West,new,2,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1664,W003,Inner West,new,1,2015,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1665,W036,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1666,W093,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,1,1,0,0,0,0
+1667,W148,Inner West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,A,1,0
+1668,W162,West,new,1,2023,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1669,W028,North,new,1,2021,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1670,W078,West,new,1,2018,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1671,W154,East,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1672,W060,South-West,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1673,W149,North,original,1,2021,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1674,W061,Inner West,original,1,2020,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1675,W044,South-West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1676,W137,South,new,1,2025,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1677,W103,East,original,1,2022,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1678,W101,East,new,1,2026,0,0,0,0,0,0,repair,0,0,0,1,0,0,0
+1679,W138,East,original,1,2018,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1680,W161,South,original,1,2026,0,0,0,0,0,0,not coded,0,0,0,0,A,1,0
+1681,W128,Inner West,new,1,2015,A,1,0,1,0,0,unclear,0,0,0,0,A,1,1
+1682,W027,Inner West,new,1,2026,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1683,W072,North,original,1,2020,D,0,1,1,0,0,repair,0,0,0,0,D,1,1
+1684,W002,Inner West,new,1,2020,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1685,W163,Inner West,original,2,2022,B,0,0,0,1,0,repair,1,0,0,0,B,0,0
+1686,W125,South,new,1,2024,D,0,1,1,0,0,unclear,0,0,0,0,D,1,1
+1687,W098,West,new,1,2021,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1688,W107,South-West,new,1,2026,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1689,W129,South-West,new,1,2025,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1690,W164,West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1691,W085,Inner West,original,1,2024,A,1,0,1,0,0,repair,0,0,0,0,A,1,1
+1692,W169,South-West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1693,W147,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1694,W066,South,new,1,2020,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1695,W089,Inner West,original,1,2019,A+D,1,1,1,0,0,inspection,0,0,0,0,A+D,1,1
+1696,W149,North,original,1,2020,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1697,W074,North,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1698,W134,West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1699,W107,South-West,new,1,2025,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1700,W173,South-West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1701,W123,South-West,original,1,2018,D,0,1,1,0,0,service,1,0,0,1,B+D,1,1
+1702,W125,South,new,1,2024,0,0,0,0,0,0,service,0,0,0,0,0,0,0
+1703,W004,South,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1704,W041,South,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1705,W122,South,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1706,W028,North,new,1,2024,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1707,W045,Inner West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1708,W132,Inner West,new,1,2026,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1709,W070,North,new,1,2022,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1710,W044,South-West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1711,W141,North,new,1,2018,0,0,0,0,0,0,inspection,0,0,0,0,0,0,0
+1712,W018,West,new,1,2020,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1713,W103,East,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1714,W114,Inner West,new,1,2026,0,0,0,0,0,0,other,1,0,0,0,0,0,0
+1715,W024,North,new,1,2020,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1716,W119,South-West,new,1,2026,B,0,0,0,1,0,unclear,0,0,0,1,0,0,0
+1717,W019,West,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1718,W025,Inner West,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1719,W023,East,original,1,2026,D,0,1,1,0,0,repair,1,0,0,0,D,1,1
+1720,W135,Inner West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1721,W058,South-West,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1722,W077,North,new,1,2022,0,0,0,0,0,0,unclear,1,0,0,0,0,0,0
+1723,W103,East,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1724,W062,South,new,2,2025,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+1725,W157,West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1726,W172,West,original,1,2022,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1727,W164,West,original,1,2025,D,0,1,1,0,0,inspection,0,0,1,0,D,1,1
+1728,W006,Inner West,new,1,2023,A,1,0,1,0,0,inspection,0,0,0,0,A,1,1
+1729,W147,South-West,original,1,2022,D,0,1,1,0,0,service,0,0,0,0,D,1,1
+1730,W071,South,new,1,2023,0,0,0,0,0,0,repair,1,1,1,0,0,0,0
+1731,W126,West,original,1,2022,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1732,W126,West,original,1,2021,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1733,W097,East,new,1,2025,B,0,0,0,1,0,repair,1,0,0,0,B+D,1,0
+1734,W103,East,original,1,2022,D,0,1,1,0,0,inspection,1,0,0,0,D,1,1
+1735,W127,South,original,1,2023,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1736,W068,West,new,1,2026,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+1737,W164,West,original,1,2024,D,0,1,1,0,0,inspection,0,0,0,0,D,1,1
+1738,W106,South,new,1,2024,0,0,0,0,0,0,inspection,1,0,0,0,0,0,0
+1739,W162,West,new,1,2023,0,0,0,0,0,0,repair,0,0,0,0,0,0,0
+1740,W093,South-West,original,1,2019,D,0,1,1,0,0,inspection,1,0,0,0,0,0,0
+1741,W111,South,original,2,2025,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1742,W122,South,new,1,2020,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1743,W043,Inner West,new,1,2024,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1744,W072,North,original,1,2026,A,1,0,1,0,0,service,1,0,0,0,A,1,1
+1745,W013,North,new,1,2025,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0
+1746,W143,North,original,1,2024,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1747,W147,South-West,original,1,2024,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1748,W044,South-West,original,1,2023,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1749,W158,West,new,1,2026,0,0,0,0,0,0,repair,1,0,0,0,0,0,0
+1750,W111,South,original,1,2021,A,1,0,1,0,0,repair,1,0,0,0,A,1,1
+1751,W034,Inner West,new,1,2019,0,0,0,0,0,0,other,0,0,0,0,0,0,0
+1752,W094,South-West,original,1,2025,0,0,0,0,0,0,not coded,0,0,0,0,0,0,0
+1753,W087,South,original,1,2019,0,0,0,0,0,0,not coded,1,0,0,0,0,0,0
+1754,W108,East,new,1,2022,0,0,0,0,0,0,unclear,0,0,0,0,0,0,0

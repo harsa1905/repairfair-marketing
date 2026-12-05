@@ -1,0 +1,13 @@
+/// What-if: share of listed Sydney workshops paying. Illustrative only.
+table Adoption
+	lineageTag: bfddd530-a1ab-4ec1-90bb-a687e85145ca
+
+	column Adoption
+		formatString: 0%
+		isNameInferred
+		sourceColumn: [Adoption]
+
+	partition Adoption = calculated
+		mode: import
+		source = SELECTCOLUMNS(GENERATESERIES(1, 15, 1), "Adoption", [Value] / 100)
+

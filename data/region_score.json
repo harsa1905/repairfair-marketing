@@ -1,0 +1,161 @@
+{
+  "label": "Planning aid, not a forecast. Weights are a judgement call; the sensitivity check tries every weighting.",
+  "criteria": {
+    "pain": "Low end of the 95% range for the share of negative reviews coded A or D",
+    "crowding": "Light vehicles per listed workshop, reversed (fewer cars per workshop scores higher)",
+    "targets": "Independent workshops listed on Google Maps",
+    "walkable": "Median other workshops within 2 km"
+  },
+  "weights": {
+    "pain": 0.35,
+    "crowding": 0.2,
+    "targets": 0.2,
+    "walkable": 0.25
+  },
+  "weightings_tried": 286,
+  "regions": {
+    "East": {
+      "a_or_d": 0.327,
+      "a_or_d_low": 0.258,
+      "a_or_d_high": 0.383,
+      "sampled_workshops": 25,
+      "workshops_listed": 46,
+      "independents": 45,
+      "vehicles_per_listed_workshop": 2953,
+      "median_others_within_2km": 19.0,
+      "pain_scaled": 1.0,
+      "crowding_scaled": 0.611,
+      "targets_scaled": 0.0,
+      "walkable_scaled": 0.462,
+      "score": 0.588,
+      "rank": 2,
+      "top1_share": 0.21,
+      "top2_share": 0.503
+    },
+    "Inner West": {
+      "a_or_d": 0.192,
+      "a_or_d_low": 0.137,
+      "a_or_d_high": 0.246,
+      "sampled_workshops": 29,
+      "workshops_listed": 96,
+      "independents": 93,
+      "vehicles_per_listed_workshop": 2158,
+      "median_others_within_2km": 26.0,
+      "pain_scaled": 0.342,
+      "crowding_scaled": 1.0,
+      "targets_scaled": 0.522,
+      "walkable_scaled": 1.0,
+      "score": 0.674,
+      "rank": 1,
+      "top1_share": 0.563,
+      "top2_share": 0.892
+    },
+    "North": {
+      "a_or_d": 0.143,
+      "a_or_d_low": 0.088,
+      "a_or_d_high": 0.205,
+      "sampled_workshops": 30,
+      "workshops_listed": 90,
+      "independents": 86,
+      "vehicles_per_listed_workshop": 3230,
+      "median_others_within_2km": 13.0,
+      "pain_scaled": 0.076,
+      "crowding_scaled": 0.476,
+      "targets_scaled": 0.446,
+      "walkable_scaled": 0.0,
+      "score": 0.211,
+      "rank": 6,
+      "top1_share": 0.0,
+      "top2_share": 0.014
+    },
+    "South": {
+      "a_or_d": 0.158,
+      "a_or_d_low": 0.114,
+      "a_or_d_high": 0.212,
+      "sampled_workshops": 30,
+      "workshops_listed": 105,
+      "independents": 98,
+      "vehicles_per_listed_workshop": 3667,
+      "median_others_within_2km": 24.0,
+      "pain_scaled": 0.217,
+      "crowding_scaled": 0.262,
+      "targets_scaled": 0.576,
+      "walkable_scaled": 0.846,
+      "score": 0.455,
+      "rank": 3,
+      "top1_share": 0.0,
+      "top2_share": 0.014
+    },
+    "South-West": {
+      "a_or_d": 0.184,
+      "a_or_d_low": 0.119,
+      "a_or_d_high": 0.244,
+      "sampled_workshops": 30,
+      "workshops_listed": 130,
+      "independents": 123,
+      "vehicles_per_listed_workshop": 4202,
+      "median_others_within_2km": 19.0,
+      "pain_scaled": 0.245,
+      "crowding_scaled": 0.0,
+      "targets_scaled": 0.848,
+      "walkable_scaled": 0.462,
+      "score": 0.371,
+      "rank": 5,
+      "top1_share": 0.01,
+      "top2_share": 0.108
+    },
+    "West": {
+      "a_or_d": 0.125,
+      "a_or_d_low": 0.074,
+      "a_or_d_high": 0.177,
+      "sampled_workshops": 30,
+      "workshops_listed": 140,
+      "independents": 137,
+      "vehicles_per_listed_workshop": 4158,
+      "median_others_within_2km": 26.0,
+      "pain_scaled": 0.0,
+      "crowding_scaled": 0.022,
+      "targets_scaled": 1.0,
+      "walkable_scaled": 1.0,
+      "score": 0.454,
+      "rank": 4,
+      "top1_share": 0.217,
+      "top2_share": 0.469
+    }
+  },
+  "nearby_km": 12,
+  "distances_km": {
+    "East to Inner West": 9.7,
+    "East to North": 13.9,
+    "East to South": 12.4,
+    "East to South-West": 23.9,
+    "East to West": 26.7,
+    "Inner West to North": 9.7,
+    "Inner West to South": 10.0,
+    "Inner West to South-West": 14.6,
+    "Inner West to West": 17.4,
+    "North to South": 19.7,
+    "North to South-West": 19.9,
+    "North to West": 16.5,
+    "South to South-West": 16.5,
+    "South to West": 24.3,
+    "South-West to West": 11.3
+  },
+  "best_nearby_pair": {
+    "default_weights": [
+      "East",
+      "Inner West"
+    ],
+    "most_often_across_weightings": [
+      "East",
+      "Inner West"
+    ],
+    "share_of_weightings": 0.521,
+    "all": {
+      "East + Inner West": 0.521,
+      "Inner West + South": 0.262,
+      "South-West + West": 0.192,
+      "Inner West + North": 0.024
+    }
+  }
+}

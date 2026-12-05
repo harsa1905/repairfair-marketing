@@ -1,0 +1,28 @@
+# Private and raw data (never published)
+research/private/
+.env
+*.log
+__pycache__/
+
+# Working files, agent briefs and logs, third-party skills
+.agents/
+.claude/
+AGENTS.md
+BRIEF.md
+REPORT.md
+SHOWCASE_PLAN.md
+design-options.html
+
+# Research notes and raw web captures stay local; the trends CSVs and the
+# unit economics workbook are kept because the rebuild scripts read them
+research/*
+!research/gtm/
+research/gtm/*
+!research/gtm/unit_economics.xlsx
+!research/gtm/manual/
+research/gtm/manual/*
+!research/gtm/manual/trends/
+
+# Unused video and Power BI local caches
+assets/video/walkthrough-earlier-build.mp4
+powerbi/**/.pbi/

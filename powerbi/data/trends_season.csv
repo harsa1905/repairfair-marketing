@@ -1,0 +1,49 @@
+series,month_num,month,search_index
+car service,1,Jan,105
+car service,2,Feb,104
+car service,3,Mar,102
+car service,4,Apr,101
+car service,5,May,105
+car service,6,Jun,103
+car service,7,Jul,102
+car service,8,Aug,100
+car service,9,Sep,96
+car service,10,Oct,92
+car service,11,Nov,97
+car service,12,Dec,93
+mechanic,1,Jan,108
+mechanic,2,Feb,105
+mechanic,3,Mar,100
+mechanic,4,Apr,95
+mechanic,5,May,98
+mechanic,6,Jun,100
+mechanic,7,Jul,104
+mechanic,8,Aug,101
+mechanic,9,Sep,98
+mechanic,10,Oct,97
+mechanic,11,Nov,98
+mechanic,12,Dec,94
+rego check,1,Jan,101
+rego check,2,Feb,101
+rego check,3,Mar,101
+rego check,4,Apr,100
+rego check,5,May,101
+rego check,6,Jun,105
+rego check,7,Jul,100
+rego check,8,Aug,100
+rego check,9,Sep,101
+rego check,10,Oct,100
+rego check,11,Nov,99
+rego check,12,Dec,91
+tyres,1,Jan,103
+tyres,2,Feb,101
+tyres,3,Mar,102
+tyres,4,Apr,102
+tyres,5,May,101
+tyres,6,Jun,102
+tyres,7,Jul,103
+tyres,8,Aug,97
+tyres,9,Sep,97
+tyres,10,Oct,94
+tyres,11,Nov,99
+tyres,12,Dec,98

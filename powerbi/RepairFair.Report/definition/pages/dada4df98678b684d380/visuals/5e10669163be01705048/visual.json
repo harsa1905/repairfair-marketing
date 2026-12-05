@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "5e10669163be01705048",
+  "position": {
+    "x": 30,
+    "y": 130,
+    "z": 3,
+    "height": 150,
+    "width": 1500,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "A or D reviews"
+                }
+              },
+              "queryRef": "_Measures.A or D reviews",
+              "nativeQueryRef": "A or D reviews",
+              "displayName": "Reviews about a surprise bill or unneeded work"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "D from inspections"
+                }
+              },
+              "queryRef": "_Measures.D from inspections",
+              "nativeQueryRef": "D from inspections",
+              "displayName": "Share of 'not needed' complaints that came from inspections"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Photo provable share"
+                }
+              },
+              "queryRef": "_Measures.Photo provable share",
+              "nativeQueryRef": "Photo provable share",
+              "displayName": "About something a photo could show"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

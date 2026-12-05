@@ -1,0 +1,36 @@
+relationship dim_workshop_region_dim_region_region
+	fromColumn: dim_workshop.region
+	toColumn: dim_region.region
+
+relationship fact_review_workshop_key_dim_workshop_workshop_key
+	fromColumn: fact_review.workshop_key
+	toColumn: dim_workshop.workshop_key
+
+relationship fact_review_code_dim_code_code
+	fromColumn: fact_review.code
+	toColumn: dim_code.code
+
+relationship fact_review_job_type_dim_job_type_job_type
+	fromColumn: fact_review.job_type
+	toColumn: dim_job_type.job_type
+
+relationship fact_review_year_dim_year_year
+	fromColumn: fact_review.year
+	toColumn: dim_year.year
+
+relationship bridge_review_topic_review_key_fact_review_review_key
+	fromColumn: bridge_review_topic.review_key
+	toColumn: fact_review.review_key
+
+relationship bridge_review_topic_topic_code_dim_topic_topic_code
+	fromColumn: bridge_review_topic.topic_code
+	toColumn: dim_topic.topic_code
+
+relationship fact_disputed_item_review_key_fact_review_review_key
+	fromColumn: fact_disputed_item.review_key
+	toColumn: fact_review.review_key
+
+relationship fact_disputed_item_item_code_dim_item_item_code
+	fromColumn: fact_disputed_item.item_code
+	toColumn: dim_item.item_code
+

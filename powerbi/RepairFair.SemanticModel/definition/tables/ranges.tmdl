@@ -1,0 +1,38 @@
+table ranges
+	lineageTag: 77bf1ecf-5679-4a29-b997-4257041e745a
+
+	column scope
+		dataType: string
+		lineageTag: bb4d1530-baf6-4ced-b428-a93e65a83177
+		sourceColumn: scope
+
+	column measure
+		dataType: string
+		lineageTag: daeb187c-2b91-45b7-8ef2-8bb34ce8d4f6
+		sourceColumn: measure
+
+	column point
+		dataType: double
+		lineageTag: 04974f09-bbc5-4722-8b92-0ac5069dd704
+		sourceColumn: point
+
+	column low_95
+		dataType: double
+		lineageTag: f813fb2c-0ebf-4d96-a737-8d7bdb6f6132
+		sourceColumn: low_95
+
+	column high_95
+		dataType: double
+		lineageTag: 87b0407e-7aba-42bd-8e4b-839639bcee7a
+		sourceColumn: high_95
+
+	partition ranges = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "ranges.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"scope", type text}, {"measure", type text}, {"point", type number}, {"low_95", type number}, {"high_95", type number}})
+				in
+				    Typed
+
