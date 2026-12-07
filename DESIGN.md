@@ -77,4 +77,4 @@ Gradients, glass, coloured bars down one side of a box, hard offset shadows, cen
 
 ## Every page
 
-Same nav strip and the same footer on the desk: "RepairFair is a working prototype, not yet available." with links to GitHub (`https://github.com/harsa1905/repairfair`) and LinkedIn (`https://www.linkedin.com/in/harsameep-khurana`). No dashes (em or en) in copy. Australian English. No workshop names, no quoted reviews.
+Same nav strip and the same footer on the desk: "RepairFair is a working prototype, not yet available." with a link to LinkedIn (`https://www.linkedin.com/in/harsameep-khurana`). No dashes (em or en) in copy. Australian English. No workshop names, no quoted reviews.

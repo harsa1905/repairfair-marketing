@@ -2,7 +2,7 @@
 
 A B2B product marketing case study and portfolio microsite for **RepairFair**, a working prototype that lets independent car repair workshops in Sydney send itemised quotes that drivers approve by text, so nothing reaches the bill without their OK.
 
-Prototype repository: https://github.com/harsa1905/repairfair
+Live site: https://harsa1905.github.io/repairfair-marketing/
 Author: Harsameep Khurana, a solo project (prototype, research and marketing): https://www.linkedin.com/in/harsameep-khurana
 
 ## Pages
